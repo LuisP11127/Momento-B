@@ -4,10 +4,15 @@ name: Escaneo diario
 # (docs/seguimiento/AAAA-MM-DD.json), con su puntuación de giro y su libro de órdenes, igual que la web al pulsar
 # «Escanear» con «Guardar en seguimiento». Usa los filtros del último escaneo de la web (docs/seguimiento/escaneo.json).
 # Después vuelve a publicar la web para que salgan en «Seguimiento».
-# GitHub puede arrancarlo unos minutos tarde. También se lanza a mano en Actions → Escaneo diario → Run workflow.
+#
+# Lo lanza cada día a las 16:00 UTC (11:00 en Lima) el Worker de Cloudflare «reloj-momento-b»: GitHub retrasa horas
+# los workflows programados y a veces se salta días, pero los lanzados así («workflow_dispatch») arrancan en segundos.
+# El horario de abajo es solo un respaldo por si el Worker falla: no hace nada si ese día (UTC) ya hubo un escaneo
+# o si GitHub lo arranca después de medianoche UTC (sería el escaneo del día siguiente).
+# También se lanza a mano en Actions → Escaneo diario → Run workflow (a mano se escanea siempre).
 on:
   schedule:
-    - cron: "0 16 * * *"  # 16:00 UTC (11:00 en Lima)
+    - cron: "30 17 * * *"  # respaldo: 17:30 UTC (12:30 en Lima)
   workflow_dispatch:
 
 permissions:
@@ -19,7 +24,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Solo para el respaldo programado: ¿hace falta escanear hoy?
+  decidir:
+    runs-on: ubuntu-latest
+    outputs:
+      saltar: ${{ steps.hoy.outputs.saltar }}
+    steps:
+      - name: ¿Hace falta? (solo el respaldo programado)
+        id: hoy
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%H)" -lt 16 ]; then
+            echo "GitHub lo arrancó después de medianoche UTC: ese día lo escanea el Worker a las 16:00."
+            echo "saltar=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          hechos=$(gh api "repos/${{ github.repository }}/actions/workflows/escaneo-diario.yml/runs?status=success&created=%3E%3D$(date -u +%F)T16:00:00Z" \
+            --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }})] | length')
+          # Desde las 16:00 UTC: un respaldo que se saltó antes (de madrugada) no cuenta como escaneo.
+          if [ "$hechos" -gt 0 ]; then
+            echo "Hoy ya hubo un escaneo diario: no hace falta el respaldo."
+            echo "saltar=true" >> "$GITHUB_OUTPUT"
+          fi
+
   escanear:
+    needs: decidir
+    if: needs.decidir.outputs.saltar != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
