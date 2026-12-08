@@ -160,10 +160,20 @@ estaban conservan su primer precio). Después vuelve a publicar la web.
 - **Día**: el de la vela diaria de Binance en tu zona horaria (la del navegador, guardada
   también en `escaneo.json`): a las 16:00 UTC, en Lima, es el seguimiento del día anterior,
   como si escanearas a las 11:00 desde la web.
+- **Quién lo lanza**: el Worker de Cloudflare `reloj-momento-b`, a las 16:00 UTC en punto.
+  El horario propio de GitHub no sirve para esto: retrasa los workflows programados
+  horas (a veces hasta el día siguiente) y algunos días se los salta; en cambio, uno
+  lanzado desde fuera arranca en segundos. El Worker necesita el secreto `GITHUB_TOKEN`
+  (en Cloudflare: **Workers → reloj-momento-b → Settings → Variables and Secrets**): una
+  clave *fine-grained* de GitHub con acceso a este repositorio y el permiso **Actions: Read
+  and write**. Su página (`https://reloj-momento-b.<tu-subdominio>.workers.dev`) dice si
+  la clave está puesta. Para cambiar la hora, cambia su Cron Trigger en Cloudflare.
+- **Respaldo**: el workflow tiene además su propio horario (17:30 UTC) por si el Worker
+  falla; no hace nada si ese día ya hubo un escaneo desde las 16:00 UTC, ni si GitHub lo
+  arranca después de medianoche UTC.
 - El resultado de cada ejecución (las monedas con su puntuación y los avisos) se ve en
-  **Actions → Escaneo diario**. GitHub puede arrancarlo unos minutos tarde. También se
-  lanza a mano con **Run workflow**. Para cambiar la hora, edita la línea `cron` del
-  workflow (en UTC).
+  **Actions → Escaneo diario**. También se lanza a mano con **Run workflow** (a mano
+  escanea siempre).
 - Usa el mismo código que la web para la puntuación y el libro de órdenes, pasado a Python
   (`momento_b/giro.py`); una prueba comprueba que los dos dan lo mismo.
 
