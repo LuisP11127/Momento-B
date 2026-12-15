@@ -1,0 +1,4732 @@
+{
+ "fecha": "2026-12-14",
+ "monedas": [
+  {
+   "mercado": "spot",
+   "simbolo": "ONGUSDT",
+   "base": "ONG",
+   "quote": "USDT",
+   "precio": 0.04599,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.38,
+     "volumen": 0.16,
+     "verdes": 0.93,
+     "obv": 0.73,
+     "flujo": 0.35,
+     "momento": 0.38,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 39
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0725,
+    "compras": {
+     "bandas": {
+      "1%": 21296,
+      "2%": 22241,
+      "5%": 22307
+     },
+     "alcance": 65.85,
+     "muro": {
+      "precio": 0.01922,
+      "dist": -58.19,
+      "usdt": 2000,
+      "veces": 26.45,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 17873,
+      "2%": 19886,
+      "5%": 23806
+     },
+     "alcance": 48,
+     "muro": {
+      "precio": 0.06312,
+      "dist": 37.31,
+      "usdt": 2103,
+      "veces": 13.55,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "ALGOUSDT",
+   "base": "ALGO",
+   "quote": "USDT",
+   "precio": 0.0995,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.67,
+     "volumen": 0,
+     "verdes": 0.36,
+     "obv": 0.93,
+     "flujo": 0.45,
+     "momento": 0.33,
+     "confirmacion": 0.67,
+     "btc": 0
+    },
+    "puntos": 45
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1676,
+    "compras": {
+     "bandas": {
+      "1%": 140189,
+      "2%": 175759,
+      "5%": 230238
+     },
+     "alcance": 10.74,
+     "muro": {
+      "precio": 0.0915,
+      "dist": -8.04,
+      "usdt": 56727,
+      "veces": 255.06,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 140878,
+      "2%": 190342,
+      "5%": 226777
+     },
+     "alcance": 10.34,
+     "muro": {
+      "precio": 0.1004,
+      "dist": 0.9,
+      "usdt": 26986,
+      "veces": 145.4,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "NMRUSDT",
+   "base": "NMR",
+   "quote": "USDT",
+   "precio": 7.32,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.82,
+     "volumen": 0.18,
+     "verdes": 0.85,
+     "obv": 1,
+     "flujo": 0.25,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 46
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1365,
+    "compras": {
+     "bandas": {
+      "1%": 18526,
+      "2%": 36675,
+      "5%": 44100
+     },
+     "alcance": 33.38,
+     "muro": {
+      "precio": 7.24,
+      "dist": -1.16,
+      "usdt": 11030,
+      "veces": 75.39,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 15083,
+      "2%": 20253,
+      "5%": 22712
+     },
+     "alcance": 23.82,
+     "muro": {
+      "precio": 8.2,
+      "dist": 11.95,
+      "usdt": 10877,
+      "veces": 139.08,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "PAXGUSDT",
+   "base": "PAXG",
+   "quote": "USDT",
+   "precio": 3681.54,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.14,
+     "volumen": 0,
+     "verdes": 0.06,
+     "obv": 0.76,
+     "flujo": 0.39,
+     "momento": 0.45,
+     "confirmacion": 0.33,
+     "btc": 0
+    },
+    "puntos": 29
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0003,
+    "compras": {
+     "bandas": {
+      "1%": 192943,
+      "2%": 192943,
+      "5%": 192943
+     },
+     "alcance": 0.14,
+     "muro": {
+      "precio": 3678.77,
+      "dist": -0.09,
+      "usdt": 15206,
+      "veces": 50.74,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 213234,
+      "2%": 213234,
+      "5%": 213234
+     },
+     "alcance": 0.21,
+     "muro": {
+      "precio": 3684.27,
+      "dist": 0.06,
+      "usdt": 15227,
+      "veces": 29.94,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "RIFUSDT",
+   "base": "RIF",
+   "quote": "USDT",
+   "precio": 0.0356,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.33,
+     "volumen": 0,
+     "verdes": 0.95,
+     "obv": 0,
+     "flujo": 0.38,
+     "momento": 0.55,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 30
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.2813,
+    "compras": {
+     "bandas": {
+      "1%": 7623,
+      "2%": 33940,
+      "5%": 57825
+     },
+     "alcance": 83.4,
+     "muro": {
+      "precio": 0.035,
+      "dist": -1.55,
+      "usdt": 24957,
+      "veces": 844.21,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 8258,
+      "2%": 11688,
+      "5%": 20169
+     },
+     "alcance": 64.84,
+     "muro": {
+      "precio": 0.0365,
+      "dist": 2.67,
+      "usdt": 2949,
+      "veces": 55.96,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "XVGUSDT",
+   "base": "XVG",
+   "quote": "USDT",
+   "precio": 0.001527,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.72,
+     "volumen": 0,
+     "verdes": 0.96,
+     "obv": 1,
+     "flujo": 0.26,
+     "momento": 0.61,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 46
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.2621,
+    "compras": {
+     "bandas": {
+      "1%": 11839,
+      "2%": 18677,
+      "5%": 21564
+     },
+     "alcance": 13.76,
+     "muro": {
+      "precio": 0.0015,
+      "dist": -1.7,
+      "usdt": 3369,
+      "veces": 201.52,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 8071,
+      "2%": 12082,
+      "5%": 20805
+     },
+     "alcance": 21.69,
+     "muro": {
+      "precio": 0.00184,
+      "dist": 20.58,
+      "usdt": 12675,
+      "veces": 116.9,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "POWRUSDT",
+   "base": "POWR",
+   "quote": "USDT",
+   "precio": 0.0383,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.71,
+     "volumen": 0.56,
+     "verdes": 0.69,
+     "obv": 0.28,
+     "flujo": 0.65,
+     "momento": 0.62,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 48
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.2608,
+    "compras": {
+     "bandas": {
+      "1%": 9105,
+      "2%": 11973,
+      "5%": 12523
+     },
+     "alcance": 52.8,
+     "muro": {
+      "precio": 0.0381,
+      "dist": -0.65,
+      "usdt": 3734,
+      "veces": 201.84,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 7301,
+      "2%": 7424,
+      "5%": 8471
+     },
+     "alcance": 120.25,
+     "muro": {
+      "precio": 0.0723,
+      "dist": 88.53,
+      "usdt": 14305,
+      "veces": 382.55,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "JOEUSDT",
+   "base": "JOE",
+   "quote": "USDT",
+   "precio": 0.0218,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.81,
+     "volumen": 1,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.7,
+     "momento": 0.94,
+     "confirmacion": 0.33,
+     "btc": 0
+    },
+    "puntos": 77
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.4598,
+    "compras": {
+     "bandas": {
+      "1%": 6480,
+      "2%": 11634,
+      "5%": 22419
+     },
+     "alcance": 66.44,
+     "muro": {
+      "precio": 0.0217,
+      "dist": -0.23,
+      "usdt": 4203,
+      "veces": 262.86,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 6486,
+      "2%": 13267,
+      "5%": 20371
+     },
+     "alcance": 88.51,
+     "muro": {
+      "precio": 0.034,
+      "dist": 56.32,
+      "usdt": 20290,
+      "veces": 724.44,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "PROMUSDT",
+   "base": "PROM",
+   "quote": "USDT",
+   "precio": 4.377,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0,
+     "volumen": 0,
+     "verdes": 0.94,
+     "obv": 0.64,
+     "flujo": 0.45,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 34
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0686,
+    "compras": {
+     "bandas": {
+      "1%": 14877,
+      "2%": 74097,
+      "5%": 89407
+     },
+     "alcance": 6.98,
+     "muro": {
+      "precio": 4.32,
+      "dist": -1.27,
+      "usdt": 50166,
+      "veces": 330.49,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 14354,
+      "2%": 22619,
+      "5%": 31771
+     },
+     "alcance": 6.02,
+     "muro": {
+      "precio": 4.5,
+      "dist": 2.85,
+      "usdt": 3100,
+      "veces": 39.29,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "PEPEUSDT",
+   "base": "PEPE",
+   "quote": "USDT",
+   "precio": 3.47e-06,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.42,
+     "volumen": 0,
+     "verdes": 0.82,
+     "obv": 0.54,
+     "flujo": 0.26,
+     "momento": 0.53,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 34
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.2886,
+    "compras": {
+     "bandas": {
+      "1%": 385257,
+      "2%": 1047137,
+      "5%": 1488843
+     },
+     "alcance": 28.72,
+     "muro": {
+      "precio": 3.4e-06,
+      "dist": -1.88,
+      "usdt": 352887,
+      "veces": 32.53,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 386451,
+      "2%": 822066,
+      "5%": 1555954
+     },
+     "alcance": 28.72,
+     "muro": {
+      "precio": 3.56e-06,
+      "dist": 2.74,
+      "usdt": 208291,
+      "veces": 16.06,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "ARKUSDT",
+   "base": "ARK",
+   "quote": "USDT",
+   "precio": 0.3143,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.33,
+     "volumen": 1,
+     "verdes": 0.94,
+     "obv": 1,
+     "flujo": 0.51,
+     "momento": 0.41,
+     "confirmacion": 1,
+     "btc": 0
+    },
+    "puntos": 68
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.2016,
+    "compras": {
+     "bandas": {
+      "1%": 5885,
+      "2%": 12328,
+      "5%": 15264
+     },
+     "alcance": 13.22,
+     "muro": {
+      "precio": 0.3101,
+      "dist": -1.37,
+      "usdt": 2067,
+      "veces": 179.6,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 3245,
+      "2%": 7319,
+      "5%": 13947
+     },
+     "alcance": 15.49,
+     "muro": {
+      "precio": 0.35,
+      "dist": 11.32,
+      "usdt": 6622,
+      "veces": 131.47,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "MEMEUSDT",
+   "base": "MEME",
+   "quote": "USDT",
+   "precio": 0.000354,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.21,
+     "volumen": 0,
+     "verdes": 0.71,
+     "obv": 1,
+     "flujo": 0.45,
+     "momento": 0.34,
+     "confirmacion": 1,
+     "btc": 0
+    },
+    "puntos": 49
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.5634,
+    "compras": {
+     "bandas": {
+      "1%": 9459,
+      "2%": 28758,
+      "5%": 55098
+     },
+     "alcance": 36.62,
+     "muro": {
+      "precio": 0.000348,
+      "dist": -1.97,
+      "usdt": 8018,
+      "veces": 48.24,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 4929,
+      "2%": 9967,
+      "5%": 13642
+     },
+     "alcance": 28.17,
+     "muro": {
+      "precio": 0.00045,
+      "dist": 26.76,
+      "usdt": 14085,
+      "veces": 75.76,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "STRKUSDT",
+   "base": "STRK",
+   "quote": "USDT",
+   "precio": 0.04332,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.67,
+     "volumen": 0.02,
+     "verdes": 0,
+     "obv": 0,
+     "flujo": 0.44,
+     "momento": 0.62,
+     "confirmacion": 1,
+     "btc": 0
+    },
+    "puntos": 37
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0307,
+    "compras": {
+     "bandas": {
+      "1%": 94680,
+      "2%": 140896,
+      "5%": 196085
+     },
+     "alcance": 3.02,
+     "muro": {
+      "precio": 0.0425,
+      "dist": -2.29,
+      "usdt": 59291,
+      "veces": 120.72,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 46613,
+      "2%": 65303,
+      "5%": 83482
+     },
+     "alcance": 4.33,
+     "muro": {
+      "precio": 0.04384,
+      "dist": 0.79,
+      "usdt": 5245,
+      "veces": 41.28,
+      "lecturas": 1
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "REZUSDT",
+   "base": "REZ",
+   "quote": "USDT",
+   "precio": 0.002307,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.34,
+     "volumen": 0,
+     "verdes": 0.49,
+     "obv": 1,
+     "flujo": 0.85,
+     "momento": 0.39,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 44
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1446,
+    "compras": {
+     "bandas": {
+      "1%": 15584,
+      "2%": 18865,
+      "5%": 18880
+     },
+     "alcance": 56.19,
+     "muro": {
+      "precio": 0.00227,
+      "dist": -1.54,
+      "usdt": 2956,
+      "veces": 140.75,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 10843,
+      "2%": 13480,
+      "5%": 18246
+     },
+     "alcance": 39.99,
+     "muro": {
+      "precio": 0.0032,
+      "dist": 38.8,
+      "usdt": 2591,
+      "veces": 41.25,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "VANAUSDT",
+   "base": "VANA",
+   "quote": "USDT",
+   "precio": 0.607,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.78,
+     "volumen": 0,
+     "verdes": 0.97,
+     "obv": 0.87,
+     "flujo": 0.6,
+     "momento": 0.59,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 51
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1649,
+    "compras": {
+     "bandas": {
+      "1%": 29838,
+      "2%": 51337,
+      "5%": 54470
+     },
+     "alcance": 55.48,
+     "muro": {
+      "precio": 0.596,
+      "dist": -1.73,
+      "usdt": 15307,
+      "veces": 255.12,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 13071,
+      "2%": 34782,
+      "5%": 49735
+     },
+     "alcance": 57.3,
+     "muro": {
+      "precio": 0.619,
+      "dist": 2.06,
+      "usdt": 13338,
+      "veces": 192.44,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "MUBARAKUSDT",
+   "base": "MUBARAK",
+   "quote": "USDT",
+   "precio": 0.02638,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.45,
+     "volumen": 0.15,
+     "verdes": 0.72,
+     "obv": 0.61,
+     "flujo": 0.5,
+     "momento": 0.61,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 41
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0882,
+    "compras": {
+     "bandas": {
+      "1%": 31509,
+      "2%": 40323,
+      "5%": 42033
+     },
+     "alcance": 7.24,
+     "muro": {
+      "precio": 0.0263,
+      "dist": -0.57,
+      "usdt": 7213,
+      "veces": 87.19,
+      "lecturas": 2
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 38250,
+      "2%": 52020,
+      "5%": 92207
+     },
+     "alcance": 7.38,
+     "muro": {
+      "precio": 0.0274,
+      "dist": 3.59,
+      "usdt": 29741,
+      "veces": 172.41,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "BANANAS31USDT",
+   "base": "BANANAS31",
+   "quote": "USDT",
+   "precio": 0.005297,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.9,
+     "volumen": 0.24,
+     "verdes": 0.92,
+     "obv": 0.93,
+     "flujo": 0.42,
+     "momento": 0.83,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 56
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0566,
+    "compras": {
+     "bandas": {
+      "1%": 10648,
+      "2%": 27681,
+      "5%": 28343
+     },
+     "alcance": 5.79,
+     "muro": {
+      "precio": 0.005208,
+      "dist": -1.71,
+      "usdt": 10416,
+      "veces": 4257.11,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 12082,
+      "2%": 30657,
+      "5%": 36905
+     },
+     "alcance": 5.58,
+     "muro": {
+      "precio": 0.005397,
+      "dist": 1.86,
+      "usdt": 10794,
+      "veces": 4054.42,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "SIGNUSDT",
+   "base": "SIGN",
+   "quote": "USDT",
+   "precio": 0.00814,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.87,
+     "volumen": 0.35,
+     "verdes": 0.89,
+     "obv": 1,
+     "flujo": 0.51,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 54
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.2051,
+    "compras": {
+     "bandas": {
+      "1%": 9555,
+      "2%": 10283,
+      "5%": 10464
+     },
+     "alcance": 54.48,
+     "muro": {
+      "precio": 0.00599,
+      "dist": -26.23,
+      "usdt": 56667,
+      "veces": 1023.02,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 11830,
+      "2%": 23318,
+      "5%": 32143
+     },
+     "alcance": 19.34,
+     "muro": {
+      "precio": 0.00919,
+      "dist": 13.18,
+      "usdt": 152634,
+      "veces": 7134.28,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "SPKUSDT",
+   "base": "SPK",
+   "quote": "USDT",
+   "precio": 0.013096,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.7,
+     "volumen": 0.52,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.7,
+     "momento": 0.64,
+     "confirmacion": 1,
+     "btc": 0
+    },
+    "puntos": 74
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0942,
+    "compras": {
+     "bandas": {
+      "1%": 21338,
+      "2%": 49939,
+      "5%": 63944
+     },
+     "alcance": 9.86,
+     "muro": {
+      "precio": 0.012829,
+      "dist": -1.98,
+      "usdt": 20526,
+      "veces": 281.94,
+      "lecturas": 1
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 16564,
+      "2%": 55452,
+      "5%": 64442
+     },
+     "alcance": 10.07,
+     "muro": {
+      "precio": 0.013352,
+      "dist": 2.01,
+      "usdt": 21363,
+      "veces": 117.19,
+      "lecturas": 1
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "SOMIUSDT",
+   "base": "SOMI",
+   "quote": "USDT",
+   "precio": 0.1507,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.84,
+     "volumen": 0,
+     "verdes": 0.97,
+     "obv": 1,
+     "flujo": 0.2,
+     "momento": 0.67,
+     "confirmacion": 1,
+     "btc": 0
+    },
+    "puntos": 60
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.199,
+    "compras": {
+     "bandas": {
+      "1%": 8420,
+      "2%": 66276,
+      "5%": 66906
+     },
+     "alcance": 33.73,
+     "muro": {
+      "precio": 0.148,
+      "dist": -1.82,
+      "usdt": 35101,
+      "veces": 700.99,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 6475,
+      "2%": 22912,
+      "5%": 59348
+     },
+     "alcance": 27.36,
+     "muro": {
+      "precio": 0.1538,
+      "dist": 2.02,
+      "usdt": 35111,
+      "veces": 383.97,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "LINEAUSDT",
+   "base": "LINEA",
+   "quote": "USDT",
+   "precio": 0.001618,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.05,
+     "volumen": 0.24,
+     "verdes": 0.77,
+     "obv": 1,
+     "flujo": 0.26,
+     "momento": 0.41,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 36
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1238,
+    "compras": {
+     "bandas": {
+      "1%": 26292,
+      "2%": 39556,
+      "5%": 82231
+     },
+     "alcance": 35.25,
+     "muro": {
+      "precio": 0.001582,
+      "dist": -2.04,
+      "usdt": 27754,
+      "veces": 555.08,
+      "lecturas": 2
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 34484,
+      "2%": 64077,
+      "5%": 82990
+     },
+     "alcance": 45.11,
+     "muro": {
+      "precio": 0.001646,
+      "dist": 1.92,
+      "usdt": 28877,
+      "veces": 441.23,
+      "lecturas": 2
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "YBUSDT",
+   "base": "YB",
+   "quote": "USDT",
+   "precio": 0.0604,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 1,
+     "volumen": 0,
+     "verdes": 0.37,
+     "obv": 0.56,
+     "flujo": 0.79,
+     "momento": 0.6,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 46
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1657,
+    "compras": {
+     "bandas": {
+      "1%": 4989,
+      "2%": 7319,
+      "5%": 15486
+     },
+     "alcance": 63.55,
+     "muro": {
+      "precio": 0.055,
+      "dist": -8.86,
+      "usdt": 30000,
+      "veces": 517.24,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 3431,
+      "2%": 5532,
+      "5%": 15800
+     },
+     "alcance": 70.84,
+     "muro": {
+      "precio": 0.098,
+      "dist": 62.39,
+      "usdt": 12789,
+      "veces": 173.45,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "SAPIENUSDT",
+   "base": "SAPIEN",
+   "quote": "USDT",
+   "precio": 0.04029,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.73,
+     "volumen": 1,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.46,
+     "momento": 1,
+     "confirmacion": 0.67,
+     "btc": 0
+    },
+    "puntos": 76
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0579,
+    "compras": {
+     "bandas": {
+      "1%": 24074,
+      "2%": 41871,
+      "5%": 46147
+     },
+     "alcance": 7.38,
+     "muro": {
+      "precio": 0.04001,
+      "dist": -0.78,
+      "usdt": 10690,
+      "veces": 85.94,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 26946,
+      "2%": 53950,
+      "5%": 58516
+     },
+     "alcance": 7.57,
+     "muro": {
+      "precio": 0.04094,
+      "dist": 1.53,
+      "usdt": 10950,
+      "veces": 130.03,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "ALLOUSDT",
+   "base": "ALLO",
+   "quote": "USDT",
+   "precio": 0.1423,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.74,
+     "volumen": 0.42,
+     "verdes": 0.91,
+     "obv": 1,
+     "flujo": 0.58,
+     "momento": 0.94,
+     "confirmacion": 0.67,
+     "btc": 0
+    },
+    "puntos": 69
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1172,
+    "compras": {
+     "bandas": {
+      "1%": 17582,
+      "2%": 28628,
+      "5%": 35044
+     },
+     "alcance": 34.49,
+     "muro": {
+      "precio": 0.14,
+      "dist": -1.55,
+      "usdt": 7718,
+      "veces": 137.07,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 15066,
+      "2%": 19169,
+      "5%": 21765
+     },
+     "alcance": 21.62,
+     "muro": {
+      "precio": 0.158,
+      "dist": 11.11,
+      "usdt": 7682,
+      "veces": 71.92,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "ATUSDT",
+   "base": "AT",
+   "quote": "USDT",
+   "precio": 0.0531,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.6,
+     "volumen": 1,
+     "verdes": 0.39,
+     "obv": 0.62,
+     "flujo": 0.6,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 50
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1885,
+    "compras": {
+     "bandas": {
+      "1%": 15755,
+      "2%": 31803,
+      "5%": 49204
+     },
+     "alcance": 50.24,
+     "muro": {
+      "precio": 0.035,
+      "dist": -34.02,
+      "usdt": 110762,
+      "veces": 738.43,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 11968,
+      "2%": 24833,
+      "5%": 36447
+     },
+     "alcance": 24.41,
+     "muro": {
+      "precio": 0.0655,
+      "dist": 23.47,
+      "usdt": 26353,
+      "veces": 131.76,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "KGSTUSDT",
+   "base": "KGST",
+   "quote": "USDT",
+   "precio": 0.011252,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.5,
+     "volumen": 0,
+     "verdes": 0.43,
+     "obv": 0.71,
+     "flujo": 0.72,
+     "momento": 0.45,
+     "confirmacion": 0.33,
+     "btc": 0
+    },
+    "puntos": 44
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0178,
+    "compras": {
+     "bandas": {
+      "1%": 177784,
+      "2%": 232755,
+      "5%": 271433
+     },
+     "alcance": 19,
+     "muro": {
+      "precio": 0.01121,
+      "dist": -0.38,
+      "usdt": 56050,
+      "veces": 15.13,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 57279,
+      "2%": 129350,
+      "5%": 456869
+     },
+     "alcance": 12.86,
+     "muro": {
+      "precio": 0.011363,
+      "dist": 0.98,
+      "usdt": 28786,
+      "veces": 63.6,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "币安人生USDT",
+   "base": "币安人生",
+   "quote": "USDT",
+   "precio": 0.4846,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.86,
+     "volumen": 0.29,
+     "verdes": 0.77,
+     "obv": 0.92,
+     "flujo": 0.05,
+     "momento": 0.57,
+     "confirmacion": 0.67,
+     "btc": 0
+    },
+    "puntos": 52
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0413,
+    "compras": {
+     "bandas": {
+      "1%": 11300,
+      "2%": 22477,
+      "5%": 24562
+     },
+     "alcance": 2.47,
+     "muro": {
+      "precio": 0.48,
+      "dist": -0.89,
+      "usdt": 2306,
+      "veces": 21.72,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 87128,
+      "2%": 128277,
+      "5%": 132058
+     },
+     "alcance": 2.4,
+     "muro": {
+      "precio": 0.487,
+      "dist": 0.56,
+      "usdt": 65548,
+      "veces": 210.08,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "XAUTUSDT",
+   "base": "XAUT",
+   "quote": "USDT",
+   "precio": 3683.52,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.14,
+     "volumen": 0,
+     "verdes": 0.39,
+     "obv": 1,
+     "flujo": 0.23,
+     "momento": 0.45,
+     "confirmacion": 0.33,
+     "btc": 0
+    },
+    "puntos": 33
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0003,
+    "compras": {
+     "bandas": {
+      "1%": 489208,
+      "2%": 489208,
+      "5%": 489208
+     },
+     "alcance": 0.24,
+     "muro": {
+      "precio": 3677.85,
+      "dist": -0.17,
+      "usdt": 85590,
+      "veces": 51.06,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 406811,
+      "2%": 406811,
+      "5%": 406811
+     },
+     "alcance": 0.31,
+     "muro": {
+      "precio": 3690.17,
+      "dist": 0.17,
+      "usdt": 57260,
+      "veces": 28.76,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "spot",
+   "simbolo": "MARSCOINUSDT",
+   "base": "MARSCOIN",
+   "quote": "USDT",
+   "precio": 0.034,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 1,
+     "volumen": 0,
+     "verdes": 0.73,
+     "obv": 0.99,
+     "flujo": 0.35,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "btc": 0
+    },
+    "puntos": 46
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.2943,
+    "compras": {
+     "bandas": {
+      "1%": 29574,
+      "2%": 68854,
+      "5%": 107065
+     },
+     "alcance": 37.32,
+     "muro": {
+      "precio": 0.0244,
+      "dist": -28.34,
+      "usdt": 82246,
+      "veces": 164.49,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 25475,
+      "2%": 50792,
+      "5%": 55028
+     },
+     "alcance": 47.42,
+     "muro": {
+      "precio": 0.047,
+      "dist": 38.03,
+      "usdt": 73975,
+      "veces": 229.86,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "ALGOUSDT",
+   "base": "ALGO",
+   "quote": "USDT",
+   "precio": 0.09934,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.67,
+     "volumen": 0,
+     "verdes": 0.32,
+     "obv": 0.91,
+     "flujo": 0.4,
+     "momento": 0.33,
+     "confirmacion": 0.67,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 45
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0134,
+    "compras": {
+     "bandas": {
+      "1%": 302980,
+      "2%": 304933,
+      "5%": 304933
+     },
+     "alcance": 1,
+     "muro": {
+      "precio": 0.09884,
+      "dist": -0.34,
+      "usdt": 38753,
+      "veces": 19.63,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 349663,
+      "2%": 371554,
+      "5%": 371554
+     },
+     "alcance": 1,
+     "muro": {
+      "precio": 0.10015,
+      "dist": 0.98,
+      "usdt": 65124,
+      "veces": 40.71,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "JOEUSDT",
+   "base": "JOE",
+   "quote": "USDT",
+   "precio": 0.02172,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.8,
+     "volumen": 1,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.37,
+     "momento": 0.93,
+     "confirmacion": 0.33,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 65
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0461,
+    "compras": {
+     "bandas": {
+      "1%": 43444,
+      "2%": 73771,
+      "5%": 158851
+     },
+     "alcance": 4.88,
+     "muro": {
+      "precio": 0.02087,
+      "dist": -3.76,
+      "usdt": 23595,
+      "veces": 20.34,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 33899,
+      "2%": 63126,
+      "5%": 107567
+     },
+     "alcance": 5,
+     "muro": {
+      "precio": 0.02243,
+      "dist": 3.44,
+      "usdt": 4677,
+      "veces": 3.91,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "1000PEPEUSDT",
+   "base": "1000PEPE",
+   "quote": "USDT",
+   "precio": 0.0034659,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.43,
+     "volumen": 0,
+     "verdes": 0.61,
+     "obv": 0.44,
+     "flujo": 0.4,
+     "momento": 0.52,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 32
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0048,
+    "compras": {
+     "bandas": {
+      "1%": 330810,
+      "2%": 330810,
+      "5%": 330810
+     },
+     "alcance": 0.29,
+     "muro": {
+      "precio": 0.0034526,
+      "dist": -0.28,
+      "usdt": 24367,
+      "veces": 13.45,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 531342,
+      "2%": 531342,
+      "5%": 531342
+     },
+     "alcance": 0.29,
+     "muro": {
+      "precio": 0.0034723,
+      "dist": 0.28,
+      "usdt": 210569,
+      "veces": 97.62,
+      "lecturas": 1
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "NMRUSDT",
+   "base": "NMR",
+   "quote": "USDT",
+   "precio": 7.311,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.82,
+     "volumen": 0.04,
+     "verdes": 0.62,
+     "obv": 0.82,
+     "flujo": 0.35,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 39
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0365,
+    "compras": {
+     "bandas": {
+      "1%": 57044,
+      "2%": 67851,
+      "5%": 67851
+     },
+     "alcance": 1.8,
+     "muro": {
+      "precio": 7.261,
+      "dist": -0.71,
+      "usdt": 10727,
+      "veces": 34.77,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 39433,
+      "2%": 46486,
+      "5%": 46486
+     },
+     "alcance": 1.5,
+     "muro": {
+      "precio": 7.366,
+      "dist": 0.72,
+      "usdt": 11238,
+      "veces": 42.64,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "XVGUSDT",
+   "base": "XVG",
+   "quote": "USDT",
+   "precio": 0.00153,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.72,
+     "volumen": 0,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.36,
+     "momento": 0.61,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 46
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1308,
+    "compras": {
+     "bandas": {
+      "1%": 34805,
+      "2%": 70455,
+      "5%": 181673
+     },
+     "alcance": 9.92,
+     "muro": {
+      "precio": 0.001451,
+      "dist": -5.1,
+      "usdt": 39951,
+      "veces": 26.14,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 27088,
+      "2%": 55273,
+      "5%": 106521
+     },
+     "alcance": 11.45,
+     "muro": {
+      "precio": 0.001625,
+      "dist": 6.28,
+      "usdt": 14863,
+      "veces": 14.18,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "BSVUSDT",
+   "base": "BSV",
+   "quote": "USDT",
+   "precio": 14.14,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.12,
+     "volumen": 0,
+     "verdes": 0.77,
+     "obv": 0.81,
+     "flujo": 0.35,
+     "momento": 0.44,
+     "confirmacion": 0.33,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 39
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0943,
+    "compras": {
+     "bandas": {
+      "1%": 49647,
+      "2%": 127681,
+      "5%": 470023
+     },
+     "alcance": 9.03,
+     "muro": {
+      "precio": 13.49,
+      "dist": -4.6,
+      "usdt": 97672,
+      "veces": 30.64,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 47684,
+      "2%": 99834,
+      "5%": 274770
+     },
+     "alcance": 8.94,
+     "muro": {
+      "precio": 15.04,
+      "dist": 6.36,
+      "usdt": 129885,
+      "veces": 108.34,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "RIFUSDT",
+   "base": "RIF",
+   "quote": "USDT",
+   "precio": 0.03548,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.33,
+     "volumen": 0,
+     "verdes": 0.69,
+     "obv": 0,
+     "flujo": 0.31,
+     "momento": 0.55,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 25
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1315,
+    "compras": {
+     "bandas": {
+      "1%": 24427,
+      "2%": 30445,
+      "5%": 116163
+     },
+     "alcance": 4.81,
+     "muro": {
+      "precio": 0.03387,
+      "dist": -4.51,
+      "usdt": 19928,
+      "veces": 99.65,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 17256,
+      "2%": 20796,
+      "5%": 53443
+     },
+     "alcance": 5.88,
+     "muro": {
+      "precio": 0.03725,
+      "dist": 5.02,
+      "usdt": 5500,
+      "veces": 34.26,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "POWRUSDT",
+   "base": "POWR",
+   "quote": "USDT",
+   "precio": 0.03825,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.71,
+     "volumen": 0.66,
+     "verdes": 0.65,
+     "obv": 0.52,
+     "flujo": 0.3,
+     "momento": 0.62,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 43
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0785,
+    "compras": {
+     "bandas": {
+      "1%": 17108,
+      "2%": 60410,
+      "5%": 185269
+     },
+     "alcance": 7.07,
+     "muro": {
+      "precio": 0.03629,
+      "dist": -5.09,
+      "usdt": 44946,
+      "veces": 79.93,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 17234,
+      "2%": 34709,
+      "5%": 126426
+     },
+     "alcance": 6.03,
+     "muro": {
+      "precio": 0.03954,
+      "dist": 3.41,
+      "usdt": 17304,
+      "veces": 58.37,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "MEMEUSDT",
+   "base": "MEME",
+   "quote": "USDT",
+   "precio": 0.0003508,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.21,
+     "volumen": 0,
+     "verdes": 0.51,
+     "obv": 0.78,
+     "flujo": 0.21,
+     "momento": 0.33,
+     "confirmacion": 1,
+     "futuros": 1,
+     "btc": 0
+    },
+    "puntos": 46
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0285,
+    "compras": {
+     "bandas": {
+      "1%": 81090,
+      "2%": 167343,
+      "5%": 243829
+     },
+     "alcance": 2.88,
+     "muro": {
+      "precio": 0.0003422,
+      "dist": -2.44,
+      "usdt": 13244,
+      "veces": 8.18,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 84647,
+      "2%": 129366,
+      "5%": 164888
+     },
+     "alcance": 2.93,
+     "muro": {
+      "precio": 0.0003515,
+      "dist": 0.21,
+      "usdt": 7899,
+      "veces": 6.63,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "ONGUSDT",
+   "base": "ONG",
+   "quote": "USDT",
+   "precio": 0.04596,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.37,
+     "volumen": 0.21,
+     "verdes": 0.74,
+     "obv": 0.51,
+     "flujo": 0.35,
+     "momento": 0.38,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 33
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0508,
+    "compras": {
+     "bandas": {
+      "1%": 50431,
+      "2%": 86989,
+      "5%": 112637
+     },
+     "alcance": 2.97,
+     "muro": {
+      "precio": 0.04533,
+      "dist": -1.4,
+      "usdt": 6125,
+      "veces": 6.3,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 45221,
+      "2%": 72107,
+      "5%": 105834
+     },
+     "alcance": 3.56,
+     "muro": {
+      "precio": 0.04653,
+      "dist": 1.21,
+      "usdt": 5063,
+      "veces": 5.26,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "1000RATSUSDT",
+   "base": "1000RATS",
+   "quote": "USDT",
+   "precio": 0.00973,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.44,
+     "volumen": 0,
+     "verdes": 0.8,
+     "obv": 0.19,
+     "flujo": 0.35,
+     "momento": 0.54,
+     "confirmacion": 0,
+     "futuros": 0.4,
+     "btc": 0
+    },
+    "puntos": 32
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1369,
+    "compras": {
+     "bandas": {
+      "1%": 14630,
+      "2%": 35236,
+      "5%": 69134
+     },
+     "alcance": 13.69,
+     "muro": {
+      "precio": 0.00915,
+      "dist": -6.06,
+      "usdt": 31869,
+      "veces": 20.73,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 14317,
+      "2%": 26357,
+      "5%": 59190
+     },
+     "alcance": 14.04,
+     "muro": {
+      "precio": 0.01093,
+      "dist": 12.22,
+      "usdt": 6930,
+      "veces": 6.38,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "STRKUSDT",
+   "base": "STRK",
+   "quote": "USDT",
+   "precio": 0.04341,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.67,
+     "volumen": 0,
+     "verdes": 0,
+     "obv": 0,
+     "flujo": 0.33,
+     "momento": 0.62,
+     "confirmacion": 1,
+     "futuros": 0.88,
+     "btc": 0
+    },
+    "puntos": 41
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.023,
+    "compras": {
+     "bandas": {
+      "1%": 263864,
+      "2%": 662552,
+      "5%": 882713
+     },
+     "alcance": 2.29,
+     "muro": {
+      "precio": 0.04251,
+      "dist": -2.13,
+      "usdt": 106477,
+      "veces": 23.16,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 408864,
+      "2%": 751346,
+      "5%": 869332
+     },
+     "alcance": 2.29,
+     "muro": {
+      "precio": 0.04432,
+      "dist": 2.04,
+      "usdt": 108959,
+      "veces": 23.75,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "REZUSDT",
+   "base": "REZ",
+   "quote": "USDT",
+   "precio": 0.002296,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.34,
+     "volumen": 0,
+     "verdes": 0.52,
+     "obv": 0.93,
+     "flujo": 0.39,
+     "momento": 0.4,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 34
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0871,
+    "compras": {
+     "bandas": {
+      "1%": 30255,
+      "2%": 67147,
+      "5%": 174826
+     },
+     "alcance": 6.01,
+     "muro": {
+      "precio": 0.002177,
+      "dist": -5.18,
+      "usdt": 35835,
+      "veces": 31.95,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 24744,
+      "2%": 38698,
+      "5%": 89758
+     },
+     "alcance": 7.71,
+     "muro": {
+      "precio": 0.00246,
+      "dist": 7.14,
+      "usdt": 35857,
+      "veces": 53.03,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "BANUSDT",
+   "base": "BAN",
+   "quote": "USDT",
+   "precio": 0.04865,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 1,
+     "volumen": 0.02,
+     "verdes": 0.9,
+     "obv": 1,
+     "flujo": 0.49,
+     "momento": 0.48,
+     "confirmacion": 0,
+     "futuros": 0.4,
+     "btc": 0
+    },
+    "puntos": 50
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0823,
+    "compras": {
+     "bandas": {
+      "1%": 15359,
+      "2%": 29543,
+      "5%": 37184
+     },
+     "alcance": 3.56,
+     "muro": {
+      "precio": 0.04781,
+      "dist": -1.67,
+      "usdt": 5951,
+      "veces": 39.67,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 9856,
+      "2%": 15061,
+      "5%": 28377
+     },
+     "alcance": 4.17,
+     "muro": {
+      "precio": 0.05064,
+      "dist": 4.15,
+      "usdt": 4656,
+      "veces": 19.61,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "CHILLGUYUSDT",
+   "base": "CHILLGUY",
+   "quote": "USDT",
+   "precio": 0.00714,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.12,
+     "volumen": 0.78,
+     "verdes": 0.31,
+     "obv": 0.36,
+     "flujo": 0.51,
+     "momento": 0.39,
+     "confirmacion": 0.67,
+     "futuros": 0.93,
+     "btc": 0
+    },
+    "puntos": 48
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.042,
+    "compras": {
+     "bandas": {
+      "1%": 12678,
+      "2%": 26104,
+      "5%": 26104
+     },
+     "alcance": 1.75,
+     "muro": {
+      "precio": 0.007038,
+      "dist": -1.44,
+      "usdt": 1998,
+      "veces": 12.18,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 22666,
+      "2%": 29617,
+      "5%": 29617
+     },
+     "alcance": 1.75,
+     "muro": {
+      "precio": 0.007167,
+      "dist": 0.36,
+      "usdt": 3003,
+      "veces": 13.12,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "VANAUSDT",
+   "base": "VANA",
+   "quote": "USDT",
+   "precio": 0.6053,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.78,
+     "volumen": 0,
+     "verdes": 0.99,
+     "obv": 0.9,
+     "flujo": 0.3,
+     "momento": 0.59,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 44
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.033,
+    "compras": {
+     "bandas": {
+      "1%": 69751,
+      "2%": 102895,
+      "5%": 106380
+     },
+     "alcance": 2.11,
+     "muro": {
+      "precio": 0.5941,
+      "dist": -1.92,
+      "usdt": 8160,
+      "veces": 16.36,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 53127,
+      "2%": 73660,
+      "5%": 73660
+     },
+     "alcance": 1.85,
+     "muro": {
+      "precio": 0.608,
+      "dist": 0.38,
+      "usdt": 3104,
+      "veces": 4.87,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "ZEREBROUSDT",
+   "base": "ZEREBRO",
+   "quote": "USDT",
+   "precio": 0.021843,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.91,
+     "volumen": 0,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.33,
+     "momento": 0.61,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 47
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1114,
+    "compras": {
+     "bandas": {
+      "1%": 9471,
+      "2%": 9471,
+      "5%": 9471
+     },
+     "alcance": 0.88,
+     "muro": {
+      "precio": 0.021648,
+      "dist": -0.87,
+      "usdt": 668,
+      "veces": 11.15,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 13703,
+      "2%": 13703,
+      "5%": 13703
+     },
+     "alcance": 0.82,
+     "muro": {
+      "precio": 0.021872,
+      "dist": 0.15,
+      "usdt": 1348,
+      "veces": 12.73,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "SWARMSUSDT",
+   "base": "SWARMS",
+   "quote": "USDT",
+   "precio": 0.005858,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.9,
+     "volumen": 0,
+     "verdes": 0.58,
+     "obv": 1,
+     "flujo": 0.37,
+     "momento": 0.54,
+     "confirmacion": 0,
+     "futuros": 0.4,
+     "btc": 0
+    },
+    "puntos": 44
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0853,
+    "compras": {
+     "bandas": {
+      "1%": 23521,
+      "2%": 40829,
+      "5%": 44809
+     },
+     "alcance": 2.22,
+     "muro": {
+      "precio": 0.005767,
+      "dist": -1.53,
+      "usdt": 1884,
+      "veces": 4.95,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 19966,
+      "2%": 31627,
+      "5%": 31627
+     },
+     "alcance": 1.93,
+     "muro": {
+      "precio": 0.005962,
+      "dist": 1.8,
+      "usdt": 941,
+      "veces": 3.92,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "PROMUSDT",
+   "base": "PROM",
+   "quote": "USDT",
+   "precio": 4.374,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0,
+     "volumen": 0,
+     "verdes": 1,
+     "obv": 0.65,
+     "flujo": 0.22,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.4,
+     "btc": 0
+    },
+    "puntos": 32
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0229,
+    "compras": {
+     "bandas": {
+      "1%": 34372,
+      "2%": 67686,
+      "5%": 97093
+     },
+     "alcance": 2.69,
+     "muro": {
+      "precio": 4.265,
+      "dist": -2.48,
+      "usdt": 5530,
+      "veces": 8.48,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 24404,
+      "2%": 65985,
+      "5%": 78365
+     },
+     "alcance": 2.48,
+     "muro": {
+      "precio": 4.459,
+      "dist": 1.95,
+      "usdt": 5106,
+      "veces": 8.65,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "AVAAIUSDT",
+   "base": "AVAAI",
+   "quote": "USDT",
+   "precio": 0.007069,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.67,
+     "volumen": 0,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.23,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 42
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.099,
+    "compras": {
+     "bandas": {
+      "1%": 20490,
+      "2%": 34238,
+      "5%": 34937
+     },
+     "alcance": 2.02,
+     "muro": {
+      "precio": 0.006984,
+      "dist": -1.27,
+      "usdt": 1836,
+      "veces": 7.56,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 11350,
+      "2%": 18594,
+      "5%": 21070
+     },
+     "alcance": 2.5,
+     "muro": {
+      "precio": 0.007199,
+      "dist": 1.77,
+      "usdt": 1387,
+      "veces": 6.93,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "MUBARAKUSDT",
+   "base": "MUBARAK",
+   "quote": "USDT",
+   "precio": 0.02649,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.45,
+     "volumen": 0,
+     "verdes": 0.83,
+     "obv": 1,
+     "flujo": 0.35,
+     "momento": 0.61,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 41
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0503,
+    "compras": {
+     "bandas": {
+      "1%": 36404,
+      "2%": 66876,
+      "5%": 130477
+     },
+     "alcance": 5.53,
+     "muro": {
+      "precio": 0.02542,
+      "dist": -4.09,
+      "usdt": 8106,
+      "veces": 9.29,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 21135,
+      "2%": 37468,
+      "5%": 70731
+     },
+     "alcance": 5.72,
+     "muro": {
+      "precio": 0.02689,
+      "dist": 1.45,
+      "usdt": 5059,
+      "veces": 17.26,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "BANANAS31USDT",
+   "base": "BANANAS31",
+   "quote": "USDT",
+   "precio": 0.00529,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.9,
+     "volumen": 0.27,
+     "verdes": 0.91,
+     "obv": 0.86,
+     "flujo": 0.23,
+     "momento": 0.82,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 48
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1637,
+    "compras": {
+     "bandas": {
+      "1%": 22251,
+      "2%": 44504,
+      "5%": 48443
+     },
+     "alcance": 2.36,
+     "muro": {
+      "precio": 0.005226,
+      "dist": -1.27,
+      "usdt": 3328,
+      "veces": 8.73,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 19969,
+      "2%": 31626,
+      "5%": 36463
+     },
+     "alcance": 2.54,
+     "muro": {
+      "precio": 0.005426,
+      "dist": 2.51,
+      "usdt": 2772,
+      "veces": 11.32,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "PAXGUSDT",
+   "base": "PAXG",
+   "quote": "USDT",
+   "precio": 3679.69,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.14,
+     "volumen": 0,
+     "verdes": 0.48,
+     "obv": 1,
+     "flujo": 0.42,
+     "momento": 0.44,
+     "confirmacion": 0.33,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 40
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0003,
+    "compras": {
+     "bandas": {
+      "1%": 401042,
+      "2%": 401042,
+      "5%": 401042
+     },
+     "alcance": 0.06,
+     "muro": {
+      "precio": 3679.26,
+      "dist": 0,
+      "usdt": 48125,
+      "veces": 99.85,
+      "lecturas": 1
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 289709,
+      "2%": 289709,
+      "5%": 289709
+     },
+     "alcance": 0.06,
+     "muro": {
+      "precio": 3680.62,
+      "dist": 0.03,
+      "usdt": 48628,
+      "veces": 2641.9,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "SIGNUSDT",
+   "base": "SIGN",
+   "quote": "USDT",
+   "precio": 0.008116,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.87,
+     "volumen": 0.29,
+     "verdes": 0.75,
+     "obv": 0.91,
+     "flujo": 0.38,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 46
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0616,
+    "compras": {
+     "bandas": {
+      "1%": 35253,
+      "2%": 47119,
+      "5%": 47119
+     },
+     "alcance": 1.71,
+     "muro": {
+      "precio": 0.008036,
+      "dist": -0.99,
+      "usdt": 11236,
+      "veces": 42.82,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 27613,
+      "2%": 40669,
+      "5%": 40669
+     },
+     "alcance": 1.7,
+     "muro": {
+      "precio": 0.008149,
+      "dist": 0.4,
+      "usdt": 1364,
+      "veces": 5.11,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "B2USDT",
+   "base": "B2",
+   "quote": "USDT",
+   "precio": 0.3701,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.14,
+     "volumen": 0,
+     "verdes": 0.98,
+     "obv": 1,
+     "flujo": 0.13,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.4,
+     "btc": 0
+    },
+    "puntos": 35
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1081,
+    "compras": {
+     "bandas": {
+      "1%": 8824,
+      "2%": 15524,
+      "5%": 39407
+     },
+     "alcance": 4.25,
+     "muro": {
+      "precio": 0.3552,
+      "dist": -3.95,
+      "usdt": 4674,
+      "veces": 28.9,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 10015,
+      "2%": 14765,
+      "5%": 38512
+     },
+     "alcance": 4.85,
+     "muro": {
+      "precio": 0.3775,
+      "dist": 2.08,
+      "usdt": 7065,
+      "veces": 44.7,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "SPKUSDT",
+   "base": "SPK",
+   "quote": "USDT",
+   "precio": 0.01307,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.7,
+     "volumen": 0.44,
+     "verdes": 0.94,
+     "obv": 1,
+     "flujo": 0.4,
+     "momento": 0.64,
+     "confirmacion": 1,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 65
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1529,
+    "compras": {
+     "bandas": {
+      "1%": 31656,
+      "2%": 94012,
+      "5%": 161776
+     },
+     "alcance": 9.63,
+     "muro": {
+      "precio": 0.01283,
+      "dist": -1.91,
+      "usdt": 24599,
+      "veces": 11.18,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 40500,
+      "2%": 81176,
+      "5%": 133005
+     },
+     "alcance": 10.47,
+     "muro": {
+      "precio": 0.01329,
+      "dist": 1.61,
+      "usdt": 22747,
+      "veces": 20.23,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "USELESSUSDT",
+   "base": "USELESS",
+   "quote": "USDT",
+   "precio": 0.08559,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0,
+     "volumen": 0.05,
+     "verdes": 0.49,
+     "obv": 0.68,
+     "flujo": 0.35,
+     "momento": 0.49,
+     "confirmacion": 1,
+     "futuros": 0.66,
+     "btc": 0
+    },
+    "puntos": 43
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0234,
+    "compras": {
+     "bandas": {
+      "1%": 65739,
+      "2%": 83026,
+      "5%": 83026
+     },
+     "alcance": 1.32,
+     "muro": {
+      "precio": 0.08494,
+      "dist": -0.79,
+      "usdt": 6640,
+      "veces": 13.7,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 54933,
+      "2%": 69248,
+      "5%": 69248
+     },
+     "alcance": 1.27,
+     "muro": {
+      "precio": 0.0864,
+      "dist": 0.92,
+      "usdt": 2184,
+      "veces": 3.83,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "SAPIENUSDT",
+   "base": "SAPIEN",
+   "quote": "USDT",
+   "precio": 0.04026,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.73,
+     "volumen": 1,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.4,
+     "momento": 1,
+     "confirmacion": 0.67,
+     "futuros": 0.65,
+     "btc": 0
+    },
+    "puntos": 74
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0579,
+    "compras": {
+     "bandas": {
+      "1%": 46109,
+      "2%": 69414,
+      "5%": 92120
+     },
+     "alcance": 2.69,
+     "muro": {
+      "precio": 0.04,
+      "dist": -0.7,
+      "usdt": 7164,
+      "veces": 10.26,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 25428,
+      "2%": 46825,
+      "5%": 50655
+     },
+     "alcance": 2.65,
+     "muro": {
+      "precio": 0.04095,
+      "dist": 1.66,
+      "usdt": 4660,
+      "veces": 11.34,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "BTRUSDT",
+   "base": "BTR",
+   "quote": "USDT",
+   "precio": 0.04408,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.62,
+     "volumen": 0,
+     "verdes": 0.41,
+     "obv": 0.81,
+     "flujo": 0.32,
+     "momento": 0.54,
+     "confirmacion": 0.33,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 42
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0984,
+    "compras": {
+     "bandas": {
+      "1%": 11346,
+      "2%": 24991,
+      "5%": 35761
+     },
+     "alcance": 3.56,
+     "muro": {
+      "precio": 0.04335,
+      "dist": -1.61,
+      "usdt": 3474,
+      "veces": 22.77,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 9569,
+      "2%": 12558,
+      "5%": 17568
+     },
+     "alcance": 4.41,
+     "muro": {
+      "precio": 0.04525,
+      "dist": 2.7,
+      "usdt": 1357,
+      "veces": 9.59,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "LINEAUSDT",
+   "base": "LINEA",
+   "quote": "USDT",
+   "precio": 0.001611,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.05,
+     "volumen": 0.19,
+     "verdes": 0.72,
+     "obv": 0.96,
+     "flujo": 0.32,
+     "momento": 0.41,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 34
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.124,
+    "compras": {
+     "bandas": {
+      "1%": 54134,
+      "2%": 114687,
+      "5%": 211846
+     },
+     "alcance": 7.75,
+     "muro": {
+      "precio": 0.001581,
+      "dist": -1.98,
+      "usdt": 27736,
+      "veces": 13.87,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 46487,
+      "2%": 105865,
+      "5%": 177841
+     },
+     "alcance": 9.94,
+     "muro": {
+      "precio": 0.001644,
+      "dist": 1.92,
+      "usdt": 30177,
+      "veces": 24.24,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "XPINUSDT",
+   "base": "XPIN",
+   "quote": "USDT",
+   "precio": 0.0006671,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.18,
+     "volumen": 0,
+     "verdes": 0.59,
+     "obv": 0.68,
+     "flujo": 0.44,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.4,
+     "btc": 0
+    },
+    "puntos": 33
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.045,
+    "compras": {
+     "bandas": {
+      "1%": 16304,
+      "2%": 27001,
+      "5%": 27764
+     },
+     "alcance": 2.33,
+     "muro": {
+      "precio": 0.0006608,
+      "dist": -0.95,
+      "usdt": 3113,
+      "veces": 25.19,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 12817,
+      "2%": 18734,
+      "5%": 19293
+     },
+     "alcance": 2.15,
+     "muro": {
+      "precio": 0.000677,
+      "dist": 1.48,
+      "usdt": 1134,
+      "veces": 7.41,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "SOMIUSDT",
+   "base": "SOMI",
+   "quote": "USDT",
+   "precio": 0.1504,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.84,
+     "volumen": 0.05,
+     "verdes": 0.96,
+     "obv": 1,
+     "flujo": 0.32,
+     "momento": 0.66,
+     "confirmacion": 1,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 62
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.133,
+    "compras": {
+     "bandas": {
+      "1%": 22956,
+      "2%": 69251,
+      "5%": 192588
+     },
+     "alcance": 8.18,
+     "muro": {
+      "precio": 0.1455,
+      "dist": -3.26,
+      "usdt": 32055,
+      "veces": 23.58,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 19461,
+      "2%": 36958,
+      "5%": 130569
+     },
+     "alcance": 8.38,
+     "muro": {
+      "precio": 0.1543,
+      "dist": 2.59,
+      "usdt": 12683,
+      "veces": 14.16,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "TRADOORUSDT",
+   "base": "TRADOOR",
+   "quote": "USDT",
+   "precio": 0.5978,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.23,
+     "volumen": 0.52,
+     "verdes": 0.97,
+     "obv": 0.88,
+     "flujo": 0.25,
+     "momento": 0.49,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 41
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0897,
+    "compras": {
+     "bandas": {
+      "1%": 20149,
+      "2%": 35635,
+      "5%": 39993
+     },
+     "alcance": 2.29,
+     "muro": {
+      "precio": 0.5845,
+      "dist": -1.58,
+      "usdt": 1988,
+      "veces": 8.6,
+      "lecturas": 1
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 18060,
+      "2%": 26439,
+      "5%": 26789
+     },
+     "alcance": 2.04,
+     "muro": {
+      "precio": 0.5945,
+      "dist": 0.1,
+      "usdt": 2043,
+      "veces": 10.21,
+      "lecturas": 1
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "COAIUSDT",
+   "base": "COAI",
+   "quote": "USDT",
+   "precio": 0.163,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.46,
+     "volumen": 0,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.43,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 43
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1226,
+    "compras": {
+     "bandas": {
+      "1%": 8222,
+      "2%": 18511,
+      "5%": 40289
+     },
+     "alcance": 7.48,
+     "muro": {
+      "precio": 0.1547,
+      "dist": -5.15,
+      "usdt": 17820,
+      "veces": 59.5,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 14927,
+      "2%": 18385,
+      "5%": 29515
+     },
+     "alcance": 9.79,
+     "muro": {
+      "precio": 0.1789,
+      "dist": 9.69,
+      "usdt": 9000,
+      "veces": 54.69,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "XANUSDT",
+   "base": "XAN",
+   "quote": "USDT",
+   "precio": 0.008571,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.67,
+     "volumen": 0,
+     "verdes": 0.36,
+     "obv": 0.86,
+     "flujo": 0.48,
+     "momento": 0.53,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 38
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1556,
+    "compras": {
+     "bandas": {
+      "1%": 19633,
+      "2%": 29271,
+      "5%": 29271
+     },
+     "alcance": 1.52,
+     "muro": {
+      "precio": 0.008481,
+      "dist": -1.08,
+      "usdt": 1739,
+      "veces": 14.14,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 12837,
+      "2%": 22272,
+      "5%": 22272
+     },
+     "alcance": 1.68,
+     "muro": {
+      "precio": 0.00867,
+      "dist": 1.12,
+      "usdt": 1033,
+      "veces": 8.99,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "YBUSDT",
+   "base": "YB",
+   "quote": "USDT",
+   "precio": 0.06031,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 1,
+     "volumen": 0,
+     "verdes": 0.28,
+     "obv": 0.44,
+     "flujo": 0.34,
+     "momento": 0.6,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 34
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0387,
+    "compras": {
+     "bandas": {
+      "1%": 14496,
+      "2%": 23825,
+      "5%": 23825
+     },
+     "alcance": 1.97,
+     "muro": {
+      "precio": 0.05924,
+      "dist": -1.73,
+      "usdt": 1531,
+      "veces": 12.14,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 12485,
+      "2%": 17081,
+      "5%": 18779
+     },
+     "alcance": 2.47,
+     "muro": {
+      "precio": 0.06105,
+      "dist": 1.27,
+      "usdt": 1648,
+      "veces": 12.23,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "CLOUSDT",
+   "base": "CLO",
+   "quote": "USDT",
+   "precio": 0.03093,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.88,
+     "volumen": 0.95,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.27,
+     "momento": 0.65,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 57
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1294,
+    "compras": {
+     "bandas": {
+      "1%": 11660,
+      "2%": 25537,
+      "5%": 38815
+     },
+     "alcance": 4.27,
+     "muro": {
+      "precio": 0.03037,
+      "dist": -1.65,
+      "usdt": 3563,
+      "veces": 14.68,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 9708,
+      "2%": 16969,
+      "5%": 23579
+     },
+     "alcance": 3.92,
+     "muro": {
+      "precio": 0.03122,
+      "dist": 1.1,
+      "usdt": 810,
+      "veces": 4.55,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "RIVERUSDT",
+   "base": "RIVER",
+   "quote": "USDT",
+   "precio": 0.7652,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 1,
+     "volumen": 0.86,
+     "verdes": 0.68,
+     "obv": 0.09,
+     "flujo": 0.44,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 45
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0174,
+    "compras": {
+     "bandas": {
+      "1%": 74336,
+      "2%": 90518,
+      "5%": 90518
+     },
+     "alcance": 1.31,
+     "muro": {
+      "precio": 0.7614,
+      "dist": -0.36,
+      "usdt": 5418,
+      "veces": 7.98,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 103333,
+      "2%": 119525,
+      "5%": 119525
+     },
+     "alcance": 1.31,
+     "muro": {
+      "precio": 0.7685,
+      "dist": 0.57,
+      "usdt": 20587,
+      "veces": 19.91,
+      "lecturas": 1
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "币安人生USDT",
+   "base": "币安人生",
+   "quote": "USDT",
+   "precio": 0.4845,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.86,
+     "volumen": 0.1,
+     "verdes": 0.77,
+     "obv": 0.82,
+     "flujo": 0.31,
+     "momento": 0.57,
+     "confirmacion": 0.67,
+     "futuros": 0.63,
+     "btc": 0
+    },
+    "puntos": 54
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0413,
+    "compras": {
+     "bandas": {
+      "1%": 42113,
+      "2%": 83896,
+      "5%": 83896
+     },
+     "alcance": 1.9,
+     "muro": {
+      "precio": 0.4762,
+      "dist": -1.85,
+      "usdt": 6507,
+      "veces": 9.03,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 52584,
+      "2%": 96665,
+      "5%": 96665
+     },
+     "alcance": 1.95,
+     "muro": {
+      "precio": 0.49,
+      "dist": 0.99,
+      "usdt": 23835,
+      "veces": 42.67,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "BLUAIUSDT",
+   "base": "BLUAI",
+   "quote": "USDT",
+   "precio": 0.005446,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.85,
+     "volumen": 0.2,
+     "verdes": 0.76,
+     "obv": 0.91,
+     "flujo": 0.29,
+     "momento": 0.52,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 44
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1164,
+    "compras": {
+     "bandas": {
+      "1%": 14960,
+      "2%": 27275,
+      "5%": 37543
+     },
+     "alcance": 2.7,
+     "muro": {
+      "precio": 0.0053,
+      "dist": -2.62,
+      "usdt": 2958,
+      "veces": 15.99,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 8728,
+      "2%": 12878,
+      "5%": 16080
+     },
+     "alcance": 3,
+     "muro": {
+      "precio": 0.005601,
+      "dist": 2.91,
+      "usdt": 1234,
+      "veces": 11.64,
+      "lecturas": 1
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "ATUSDT",
+   "base": "AT",
+   "quote": "USDT",
+   "precio": 0.05286,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.6,
+     "volumen": 1,
+     "verdes": 0.36,
+     "obv": 0.47,
+     "flujo": 0.6,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 45
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0252,
+    "compras": {
+     "bandas": {
+      "1%": 33055,
+      "2%": 77051,
+      "5%": 77051
+     },
+     "alcance": 1.88,
+     "muro": {
+      "precio": 0.05213,
+      "dist": -1.66,
+      "usdt": 4348,
+      "veces": 6.51,
+      "lecturas": 1
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 32200,
+      "2%": 62665,
+      "5%": 62665
+     },
+     "alcance": 1.9,
+     "muro": {
+      "precio": 0.0536,
+      "dist": 1.11,
+      "usdt": 6151,
+      "veces": 11.17,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "ALLOUSDT",
+   "base": "ALLO",
+   "quote": "USDT",
+   "precio": 0.14223,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.74,
+     "volumen": 0.32,
+     "verdes": 0.83,
+     "obv": 1,
+     "flujo": 0.42,
+     "momento": 0.94,
+     "confirmacion": 0.67,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 60
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0211,
+    "compras": {
+     "bandas": {
+      "1%": 32457,
+      "2%": 32457,
+      "5%": 32457
+     },
+     "alcance": 0.95,
+     "muro": {
+      "precio": 0.14072,
+      "dist": -0.9,
+      "usdt": 2748,
+      "veces": 17.3,
+      "lecturas": 1
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 29792,
+      "2%": 29792,
+      "5%": 29792
+     },
+     "alcance": 0.84,
+     "muro": {
+      "precio": 0.14316,
+      "dist": 0.82,
+      "usdt": 5141,
+      "veces": 33.12,
+      "lecturas": 1
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "BIRBUSDT",
+   "base": "BIRB",
+   "quote": "USDT",
+   "precio": 0.06693,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.72,
+     "volumen": 0.75,
+     "verdes": 0.69,
+     "obv": 1,
+     "flujo": 0.31,
+     "momento": 0.92,
+     "confirmacion": 1,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 68
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0746,
+    "compras": {
+     "bandas": {
+      "1%": 22250,
+      "2%": 53492,
+      "5%": 53492
+     },
+     "alcance": 1.63,
+     "muro": {
+      "precio": 0.06595,
+      "dist": -1.62,
+      "usdt": 3976,
+      "veces": 26.91,
+      "lecturas": 1
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 28037,
+      "2%": 47251,
+      "5%": 47261
+     },
+     "alcance": 2.09,
+     "muro": {
+      "precio": 0.06808,
+      "dist": 1.56,
+      "usdt": 2970,
+      "veces": 14.63,
+      "lecturas": 1
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "AZTECUSDT",
+   "base": "AZTEC",
+   "quote": "USDT",
+   "precio": 0.007654,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0,
+     "volumen": 0,
+     "verdes": 0.92,
+     "obv": 1,
+     "flujo": 0.38,
+     "momento": 0.36,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 34
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0566,
+    "compras": {
+     "bandas": {
+      "1%": 19422,
+      "2%": 35874,
+      "5%": 40751
+     },
+     "alcance": 2.84,
+     "muro": {
+      "precio": 0.007521,
+      "dist": -1.74,
+      "usdt": 6043,
+      "veces": 41.96,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 18946,
+      "2%": 28124,
+      "5%": 28124
+     },
+     "alcance": 1.83,
+     "muro": {
+      "precio": 0.007692,
+      "dist": 0.5,
+      "usdt": 1196,
+      "veces": 6.79,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "GWEIUSDT",
+   "base": "GWEI",
+   "quote": "USDT",
+   "precio": 0.01045,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.67,
+     "volumen": 0.38,
+     "verdes": 0.84,
+     "obv": 0.71,
+     "flujo": 0.37,
+     "momento": 0.43,
+     "confirmacion": 0.67,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 53
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.1274,
+    "compras": {
+     "bandas": {
+      "1%": 19231,
+      "2%": 42945,
+      "5%": 338987
+     },
+     "alcance": 10.77,
+     "muro": {
+      "precio": 0.0097,
+      "dist": -7.27,
+      "usdt": 78255,
+      "veces": 25.83,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 18751,
+      "2%": 34844,
+      "5%": 141908
+     },
+     "alcance": 12.39,
+     "muro": {
+      "precio": 0.011,
+      "dist": 5.16,
+      "usdt": 102506,
+      "veces": 62.33,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "TRIAUSDT",
+   "base": "TRIA",
+   "quote": "USDT",
+   "precio": 0.002173,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.51,
+     "volumen": 0,
+     "verdes": 0.6,
+     "obv": 0.94,
+     "flujo": 0.27,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 35
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0919,
+    "compras": {
+     "bandas": {
+      "1%": 5957,
+      "2%": 16000,
+      "5%": 57057
+     },
+     "alcance": 5.22,
+     "muro": {
+      "precio": 0.002067,
+      "dist": -4.88,
+      "usdt": 6638,
+      "veces": 29.52,
+      "lecturas": 1
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 8495,
+      "2%": 15664,
+      "5%": 46306
+     },
+     "alcance": 6.16,
+     "muro": {
+      "precio": 0.002284,
+      "dist": 5.11,
+      "usdt": 5968,
+      "veces": 27.14,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "XAUTUSDT",
+   "base": "XAUT",
+   "quote": "USDT",
+   "precio": 3682,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.14,
+     "volumen": 0,
+     "verdes": 0.45,
+     "obv": 1,
+     "flujo": 0.44,
+     "momento": 0.45,
+     "confirmacion": 0.33,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 40
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0003,
+    "compras": {
+     "bandas": {
+      "1%": 531905,
+      "2%": 531905,
+      "5%": 531905
+     },
+     "alcance": 0.08,
+     "muro": {
+      "precio": 3680.1,
+      "dist": -0.05,
+      "usdt": 55617,
+      "veces": 142.6,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 837354,
+      "2%": 837354,
+      "5%": 837354
+     },
+     "alcance": 0.1,
+     "muro": {
+      "precio": 3684.64,
+      "dist": 0.08,
+      "usdt": 40118,
+      "veces": 19.11,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "BASEDUSDT",
+   "base": "BASED",
+   "quote": "USDT",
+   "precio": 0.04401,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.82,
+     "volumen": 0.35,
+     "verdes": 0.81,
+     "obv": 0.71,
+     "flujo": 0.3,
+     "momento": 0.88,
+     "confirmacion": 1,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 62
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0984,
+    "compras": {
+     "bandas": {
+      "1%": 16655,
+      "2%": 28000,
+      "5%": 54022
+     },
+     "alcance": 3.24,
+     "muro": {
+      "precio": 0.04288,
+      "dist": -2.56,
+      "usdt": 7051,
+      "veces": 23.16,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 14462,
+      "2%": 20509,
+      "5%": 31942
+     },
+     "alcance": 3.06,
+     "muro": {
+      "precio": 0.04508,
+      "dist": 2.44,
+      "usdt": 6016,
+      "veces": 26.76,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "ZESTUSDT",
+   "base": "ZEST",
+   "quote": "USDT",
+   "precio": 0.10626,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.5,
+     "volumen": 0,
+     "verdes": 0.31,
+     "obv": 0.41,
+     "flujo": 0.37,
+     "momento": 0.45,
+     "confirmacion": 0,
+     "futuros": 0.4,
+     "btc": 0
+    },
+    "puntos": 29
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0847,
+    "compras": {
+     "bandas": {
+      "1%": 38716,
+      "2%": 44520,
+      "5%": 44520
+     },
+     "alcance": 1.43,
+     "muro": {
+      "precio": 0.10525,
+      "dist": -0.97,
+      "usdt": 18525,
+      "veces": 125.5,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 9676,
+      "2%": 17503,
+      "5%": 17503
+     },
+     "alcance": 1.85,
+     "muro": {
+      "precio": 0.10718,
+      "dist": 0.84,
+      "usdt": 2325,
+      "veces": 29.51,
+      "lecturas": 2
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "GRVTUSDT",
+   "base": "GRVT",
+   "quote": "USDT",
+   "precio": 0.1154,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.67,
+     "volumen": 0,
+     "verdes": 1,
+     "obv": 1,
+     "flujo": 0.31,
+     "momento": 0.48,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 43
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0869,
+    "compras": {
+     "bandas": {
+      "1%": 15870,
+      "2%": 42480,
+      "5%": 75829
+     },
+     "alcance": 12.82,
+     "muro": {
+      "precio": 0.1023,
+      "dist": -10.69,
+      "usdt": 44106,
+      "veces": 36.95,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 11671,
+      "2%": 21339,
+      "5%": 49447
+     },
+     "alcance": 12.22,
+     "muro": {
+      "precio": 0.1246,
+      "dist": 8.77,
+      "usdt": 7740,
+      "veces": 11.69,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "STARUSDT",
+   "base": "STAR",
+   "quote": "USDT",
+   "precio": 0.03292,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.79,
+     "volumen": 0,
+     "verdes": 0.42,
+     "obv": 0.47,
+     "flujo": 0.4,
+     "momento": 0.49,
+     "confirmacion": 0,
+     "futuros": 0.4,
+     "btc": 0
+    },
+    "puntos": 35
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0912,
+    "compras": {
+     "bandas": {
+      "1%": 8206,
+      "2%": 16076,
+      "5%": 50924
+     },
+     "alcance": 3.97,
+     "muro": {
+      "precio": 0.03171,
+      "dist": -3.63,
+      "usdt": 13137,
+      "veces": 73.81,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 9463,
+      "2%": 14063,
+      "5%": 21198
+     },
+     "alcance": 4.3,
+     "muro": {
+      "precio": 0.03303,
+      "dist": 0.38,
+      "usdt": 1599,
+      "veces": 11.25,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "PONSUSDT",
+   "base": "PONS",
+   "quote": "USDT",
+   "precio": 0.1412,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 0.97,
+     "volumen": 0.84,
+     "verdes": 0.59,
+     "obv": 0.99,
+     "flujo": 0.37,
+     "momento": 0.65,
+     "confirmacion": 0.67,
+     "futuros": 0.55,
+     "btc": 0
+    },
+    "puntos": 65
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0707,
+    "compras": {
+     "bandas": {
+      "1%": 119847,
+      "2%": 226690,
+      "5%": 368359
+     },
+     "alcance": 7.11,
+     "muro": {
+      "precio": 0.1401,
+      "dist": -0.88,
+      "usdt": 36157,
+      "veces": 13.5,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 71400,
+      "2%": 131669,
+      "5%": 317412
+     },
+     "alcance": 7.11,
+     "muro": {
+      "precio": 0.145,
+      "dist": 2.58,
+      "usdt": 103361,
+      "veces": 42.87,
+      "lecturas": 3
+     }
+    }
+   }
+  },
+  {
+   "mercado": "futures",
+   "simbolo": "MARSCOINUSDT",
+   "base": "MARSCOIN",
+   "quote": "USDT",
+   "precio": 0.0339,
+   "hora": "2026-12-15T16:02:00.900Z",
+   "intervalo": "1d",
+   "giro": {
+    "v": 1,
+    "partes": {
+     "estructura": 1,
+     "volumen": 0,
+     "verdes": 0.72,
+     "obv": 0.97,
+     "flujo": 0.31,
+     "momento": 0.47,
+     "confirmacion": 0,
+     "futuros": 0.25,
+     "btc": 0
+    },
+    "puntos": 43
+   },
+   "libro": {
+    "lecturas": 3,
+    "spread": 0.0689,
+    "compras": {
+     "bandas": {
+      "1%": 50319,
+      "2%": 94116,
+      "5%": 120210
+     },
+     "alcance": 3.27,
+     "muro": {
+      "precio": 0.0333,
+      "dist": -1.7,
+      "usdt": 10611,
+      "veces": 11.17,
+      "lecturas": 3
+     }
+    },
+    "ventas": {
+     "bandas": {
+      "1%": 37935,
+      "2%": 61272,
+      "5%": 84339
+     },
+     "alcance": 3.4,
+     "muro": {
+      "precio": 0.03462,
+      "dist": 2.2,
+      "usdt": 5044,
+      "veces": 6.45,
+      "lecturas": 3
+     }
+    }
+   }
+  }
+ ]
+}
