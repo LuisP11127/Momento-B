@@ -143,6 +143,26 @@ hasta dónde llegan y la orden más grande de cada lado (el «muro»), con su di
 tamaño frente a la mediana y en cuántas lecturas seguía ahí. Por ahora no entra en la
 puntuación: cuando haya bastantes días se podrá medir igual que las demás partes.
 
+### Prioridad
+
+La etiqueta **Prioridad** marca las monedas de la lista cuya **vela diaria en curso**, en el
+momento del escaneo, tiene:
+
+- **20 % o más de rango** (del mínimo al máximo del día), y
+- **13 M USDT o menos de volumen** en el día.
+
+No quita ninguna moneda: sale en la tarjeta, en el gráfico ampliado y en el seguimiento, y el
+filtro **Solo prioridad** deja solo esas. Se usa siempre la vela de 1D, aunque escanees en otra
+temporalidad. Si la moneda está en spot y en futuros decide la vela de futuros, y se marcan las
+dos. Se guarda con el seguimiento como `"prioridad": {"rango": 25.1, "volumen": 5000000}` (solo en
+las que la cumplen), también en el escaneo diario.
+
+En una simulación con velas de 1 hora de 1296 pares (enero de 2023 a diciembre de 2026) con la
+lista de las 16:00 UTC, llegaron a +50 % en 10 días el **16,3 %** de las marcadas y el **5,4 %** de
+toda la lista; cayeron −20 % sin llegar el 21 % y el 16 %. Sale menos de una al día de media, y dos
+de cada tres días ninguna. La mayoría no llega a +50 %: es una referencia, no una recomendación
+de inversión.
+
 ### Escaneo diario automático
 
 El workflow **Escaneo diario** (`.github/workflows/escaneo-diario.yml`) escanea Binance
@@ -305,6 +325,7 @@ y se abre en el navegador. Es un solo archivo que puedes guardar o compartir.
   se recuerdan en el navegador y el seguimiento guarda siempre todas las monedas):
   - **Solo velas cerradas**: quita las monedas que cumplen la condición solo gracias a la
     vela que todavía se está formando;
+  - **Solo prioridad**: las que llevan la etiqueta [Prioridad](#prioridad);
   - **Cruce reciente**: la MA rápida cruzó por encima de la media hace como mucho N velas
     (de la temporalidad del escaneo);
   - **Acumulación**: velas diarias seguidas, hasta la última cerrada, con el cuerpo

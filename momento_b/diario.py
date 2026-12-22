@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -24,7 +25,7 @@ from zoneinfo import ZoneInfo
 from .binance import MARKETS, BinanceClient, BinanceError
 from .giro import (
     BOOK_GAP, BOOK_LIMIT, BOOK_READS, GIRO_VERSION, book_metrics, book_summary, closed_rows, conf_tf, giro_parts,
-    giro_score, giro_weights, row,
+    giro_score, giro_weights, js_round, row,
 )
 from .scanner import INTERVAL_MINUTES, ScanConfig, scan_market
 
@@ -32,7 +33,11 @@ SETTINGS_FILE = "escaneo.json"  # filtros del último escaneo de la web
 GIRO_FILE = "giro.json"         # pesos del indicador de giro
 DEFAULTS = {"mercado": "ambos", "intervalo": "1d", "volumen_min": 0, "zona": "America/Lima"}
 CHART_LIMIT = 299  # las mismas velas que usa la web para la puntuación
-COIN_KEYS = ("mercado", "simbolo", "base", "quote", "precio", "hora", "intervalo", "giro", "libro")
+COIN_KEYS = ("mercado", "simbolo", "base", "quote", "precio", "hora", "intervalo", "giro", "libro", "prioridad")
+# Marca «prioridad»: la misma regla que la web (markPriority en report_template.html).
+PRIO_RANGE = 20.0  # % de mínimo a máximo de la vela del día
+PRIO_VOLUME = 13e6  # USDT de la vela del día, como mucho
+DAY_MS = 86400000
 
 
 def read_json(path: Path) -> Optional[dict]:
@@ -111,6 +116,38 @@ def day_text(day: dict) -> str:
     return json.dumps(day, ensure_ascii=False, indent=1) + "\n"
 
 
+def coin_name(coin: dict) -> str:
+    """Moneda sin el multiplicador de algunos futuros (1000PEPE → PEPE), como coinOf en la web."""
+    return re.sub(r"^(1000000|100000|10000|1000|1M)(?=[A-Z])", "", str(coin.get("base") or coin["simbolo"]))
+
+
+def priority_of(rows: Optional[list], now: float) -> Optional[dict]:
+    """Rango y volumen de la vela diaria en curso si cumple la regla de prioridad; si no, None."""
+    k = rows[-1] if rows else None
+    if not k or k[0] + DAY_MS <= now or not k[3] > 0 or not (k[6] or 0) > 0:
+        return None
+    rango = (k[2] / k[3] - 1) * 100
+    if rango < PRIO_RANGE - 1e-9 or k[6] > PRIO_VOLUME:
+        return None
+    return {"rango": js_round(rango * 10) / 10, "volumen": int(js_round(k[6]))}
+
+
+def mark_priority(coins: Sequence[dict]) -> None:
+    """Marca las monedas con prioridad. Si está en spot y en futuros, decide futuros y vale para las dos.
+
+    Cada moneda trae en «_prio» el resultado de su propia vela; aquí se quita.
+    """
+    by_coin: dict[str, dict] = {}
+    for coin in coins:
+        if coin["mercado"] == "futures" or coin_name(coin) not in by_coin:
+            by_coin[coin_name(coin)] = coin
+    marks = {name: coin.get("_prio") for name, coin in by_coin.items()}
+    for coin in coins:
+        coin.pop("_prio", None)
+        if marks[coin_name(coin)]:
+            coin["prioridad"] = marks[coin_name(coin)]
+
+
 def _pool(items, worker: Callable, workers: int = 8) -> list:
     with ThreadPoolExecutor(max_workers=workers) as pool:
         return list(pool.map(worker, items))
@@ -142,8 +179,15 @@ def scan_tracking_market(client, interval: str, min_volume: float, weights: dict
         except BinanceError:
             return default
 
+    prio: dict[str, Optional[dict]] = {}
+
     def candles(symbol, tf, ms, limit=CHART_LIMIT):
-        return optional(lambda: closed_rows([row(k) for k in client.klines(symbol, tf, limit)], ms, now_ms()))
+        data = optional(lambda: [row(k) for k in client.klines(symbol, tf, limit)])
+        if data is None:
+            return None
+        if tf == "1d" and limit == CHART_LIMIT:  # la vela del día, antes de quitar la que está en curso
+            prio[symbol] = priority_of(data, now_ms())
+        return closed_rows(data, ms, now_ms())
 
     rows = _pool(signals, lambda s: candles(s.symbol, interval, tf_ms))
     conf = _pool(signals, lambda s: candles(s.symbol, ctf, ctf_ms))
@@ -182,7 +226,7 @@ def scan_tracking_market(client, interval: str, min_volume: float, weights: dict
     coins = []
     for i, s in enumerate(signals):
         coin = {"mercado": market.key, "simbolo": s.symbol, "base": s.base, "quote": s.quote, "precio": s.price,
-                "intervalo": interval}
+                "intervalo": interval, "_prio": prio.get(s.symbol)}
         partes = giro_parts(rows[i], conf[i], btc, futs[i]) if rows[i] else None
         if partes:
             coin["giro"] = {"v": GIRO_VERSION, "partes": partes, "puntos": giro_score(partes, weights)}
@@ -216,6 +260,7 @@ def scan_day(settings: dict, weights: dict, client_factory: Optional[Callable] =
             notes.append(f"{MARKETS[key].label}: {exc}")
     if not coins:
         return None, notes, failed
+    mark_priority(coins)
     hora = now_ms()  # como la web: la hora en que termina el escaneo
     for coin in coins:
         coin["hora"] = iso_ms(hora)
@@ -228,9 +273,12 @@ def summary_markdown(settings: dict, day: Optional[dict], notes: Sequence[str]) 
              f"velas {settings['intervalo']}, volumen mínimo {vol:g} USDT", ""]
     if day:
         lines += [f"**{len(day['monedas'])} monedas** para «Seguimiento {day['fecha']}».", "",
-                  "| Moneda | Mercado | Precio | Giro |", "| --- | --- | ---: | ---: |"]
-        for c in sorted(day["monedas"], key=lambda c: -((c.get("giro") or {}).get("puntos") or -1)):
-            lines.append(f"| {c['simbolo']} | {c['mercado']} | {c['precio']:g} | {(c.get('giro') or {}).get('puntos', '—')} |")
+                  "| Moneda | Mercado | Precio | Giro | Prioridad |", "| --- | --- | ---: | ---: | --- |"]
+        # Las de prioridad, primero.
+        for c in sorted(day["monedas"], key=lambda c: ("prioridad" not in c, -((c.get("giro") or {}).get("puntos") or -1))):
+            prio = c.get("prioridad")
+            mark = f"sí: rango {prio['rango']:g} %, {prio['volumen'] / 1e6:.1f} M" if prio else ""
+            lines.append(f"| {c['simbolo']} | {c['mercado']} | {c['precio']:g} | {(c.get('giro') or {}).get('puntos', '—')} | {mark} |")
     else:
         lines.append("Ninguna moneda cumple la condición.")
     if notes:

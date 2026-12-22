@@ -24,9 +24,9 @@ from .scanner import is_tokenized_stock
 
 DAY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 COIN_FIELDS = ("mercado", "simbolo", "base", "quote", "precio", "hora", "intervalo")
-# Indicador de giro al escanear (solo los escaneos desde que existe). El libro de órdenes («libro») se queda en los
+# Indicador de giro y marca de prioridad al escanear (solo los escaneos desde que existen). El libro de órdenes («libro») se queda en los
 # archivos de cada día pero no se publica: la web todavía no lo usa y haría más pesado seguimiento.json.
-OPTIONAL_COIN_FIELDS = ("giro",)
+OPTIONAL_COIN_FIELDS = ("giro", "prioridad")
 STARS_FILE = "estrellas.json"  # monedas con estrella, en la misma carpeta que los días de seguimiento
 GIRO_FILE = "giro.json"  # pesos del indicador de giro
 SETTINGS_FILE = "escaneo.json"  # filtros del último escaneo de la web, para el escaneo diario

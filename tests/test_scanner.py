@@ -587,7 +587,7 @@ def test_collect_tracking_keeps_giro_but_not_the_order_book(tmp_path):
     giro = {"v": 1, "partes": {"estructura": 0.8, "flujo": 0.4}, "puntos": 62}
     coins = [
         {"mercado": "spot", "simbolo": "AAAUSDT", "precio": 1, "hora": "x", "intervalo": "1d", "giro": giro,
-         "libro": {"lecturas": 3, "spread": 0.1}},
+         "libro": {"lecturas": 3, "spread": 0.1}, "prioridad": {"rango": 25.1, "volumen": 5000000}},
         {"mercado": "spot", "simbolo": "BBBUSDT", "precio": 2, "hora": "x", "intervalo": "1d", "giro": "no válido"},
     ]
     (tmp_path / "2026-10-19.json").write_text(json.dumps({"fecha": "2026-10-19", "monedas": coins}), encoding="utf-8")
@@ -595,6 +595,7 @@ def test_collect_tracking_keeps_giro_but_not_the_order_book(tmp_path):
     first, second = web.collect_tracking(tmp_path)[0]["monedas"]
 
     assert first["giro"] == giro
+    assert first["prioridad"] == {"rango": 25.1, "volumen": 5000000}
     assert "libro" not in first  # se queda en el archivo del día, no se publica
     assert "giro" not in second
 
