@@ -8,6 +8,7 @@ import json
 import random
 import shutil
 import subprocess
+import time
 from pathlib import Path
 
 import pytest
@@ -30,11 +31,14 @@ def run_web(cases):
     html = TEMPLATE.read_text(encoding="utf-8")
     code = "\n".join([
         between(html, "  function sma(values, period) {", "  function tokens() {"),
+        "const DAY_MS = 86400000, state = {};",
+        between(html, "  function coinOf(it) {", "  // Cada moneda una sola vez"),
+        between(html, "  const PRIO_RANGE = 20", "  function priorityBadge("),
         between(html, "  const GIRO_VERSION = 1;", "  const giroLevel"),
         between(html, "  const BOOK_READS = 3", "  async function scanMarket("),
         """
         const input = JSON.parse(require("fs").readFileSync(0, "utf8"));
-        const out = input.map((c) => c.depths
+        const out = input.map((c) => c.mercados ? (markPriority(c.mercados, c.interval), Object.values(c.mercados).flatMap((m) => m.coincidencias.map((k) => k.prioridad || null))) : c.depths
           ? bookSummary(c.depths.map(bookMetrics))
           : (() => { const p = giroParts(c.rows, c.conf, c.btc, c.fut); return { partes: p, puntos: giroScore(p, c.weights) }; })());
         process.stdout.write(JSON.stringify(out));
@@ -99,6 +103,56 @@ def test_order_book_matches_the_web():
     for case, expected in zip(cases, web):
         assert giro.book_summary([giro.book_metrics(d) for d in case["depths"]]) == expected
     assert web[-1]["compras"]["muro"] == {"precio": 98.5, "dist": -1.5, "usdt": 9850, "veces": 9.95, "lecturas": 1}
+
+
+def day_rows(now, high=125.0, low=100.0, volume=5e6, shift=0):
+    start = now // DAY * DAY - shift * DAY
+    return [[start - DAY, 100, 300, 90, 110, 1, 1e6, 1], [start, 110, high, low, 120, 1, volume, 1]]
+
+
+def test_priority_matches_the_web():
+    now = int(time.time() * 1000)
+    rnd = random.Random(5)
+    cases = []
+    for k in range(30):
+        def coin(market, base):
+            return {"mercado": market, "simbolo": base + "USDT", "base": base,
+                    "velas": day_rows(now, high=100 * rnd.uniform(1.1, 1.35), volume=rnd.uniform(1e6, 22e6))}
+        spot = [coin("spot", b) for b in ("PEPE", "AAA", "BBB")]
+        futures = [coin("futures", b) for b in ("1000PEPE", "AAA", "CCC")]
+        if k % 2:  # escaneo en 4h: la vela del día está en los gráficos
+            for c in spot + futures:
+                c["graficos"] = {"1d": c.pop("velas")}
+                c["velas"] = [[0, 1, 1, 1, 1, 1, 1, 1]]
+        cases.append({"interval": "4h" if k % 2 else "1d", "mercados": {"spot": {"coincidencias": spot}, "futures": {"coincidencias": futures}}})
+    web = run_web(cases)
+    total = 0
+    for case, expected in zip(cases, web):
+        coins = [{**c, "_prio": diario.priority_of(c["velas"] if case["interval"] == "1d" else c["graficos"]["1d"], now)}
+                 for m in case["mercados"].values() for c in m["coincidencias"]]
+        diario.mark_priority(coins)
+        assert [c.get("prioridad") for c in coins] == expected
+        assert coins[0].get("prioridad") == coins[3].get("prioridad")  # PEPE y 1000PEPE son la misma moneda
+        total += sum(bool(p) for p in expected)
+    assert 20 < total < 160
+
+
+def test_priority_rule_limits():
+    now = 1795564800000 + 16 * 3600000
+    ok = {"rango": 25.0, "volumen": 5000000}
+    assert diario.priority_of(day_rows(now), now) == ok
+    assert diario.priority_of(day_rows(now, high=120, volume=13e6), now) == {"rango": 20.0, "volumen": 13000000}  # justo en el límite
+    assert diario.priority_of(day_rows(now, high=119.9), now) is None
+    assert diario.priority_of(day_rows(now, volume=13e6 + 1), now) is None
+    assert diario.priority_of(day_rows(now, volume=0), now) is None      # sin volumen: no cotiza
+    assert diario.priority_of(day_rows(now, shift=1), now) is None       # la última vela no es la de hoy
+    assert diario.priority_of(None, now) is None
+    coins = [{"mercado": "spot", "simbolo": "AAAUSDT", "base": "AAA", "_prio": ok},
+             {"mercado": "futures", "simbolo": "AAAUSDT", "base": "AAA", "_prio": None},
+             {"mercado": "spot", "simbolo": "BBBUSDT", "base": "BBB", "_prio": ok}]
+    diario.mark_priority(coins)
+    assert ["prioridad" in c for c in coins] == [False, False, True]  # en AAA decide futuros
+    assert not any("_prio" in c for c in coins)
 
 
 def test_js_round_rounds_halves_up():
@@ -222,6 +276,29 @@ def test_scan_day_saves_coins_with_giro_and_order_book(tmp_path, monkeypatch):
     day, notes, failed = diario.scan_day(settings, giro.GIRO_DEFAULT, client_factory=blocked, now_ms=lambda: now,
                                          sleep=lambda s: None, log=lambda m: None)
     assert failed == ["futures"] and len(day["monedas"]) == 1 and "451" in notes[0]
+
+
+def test_scan_day_marks_priority_without_dropping_coins():
+    now = 1795564800000 + 16 * 3600000
+
+    class Wide(FakeClient):
+        def klines(self, symbol, interval, limit):
+            rows = super().klines(symbol, interval, limit)
+            if interval == "1d":
+                rows[-1][3] = str(float(rows[-1][2]) / 1.3)  # vela de hoy: 30 % de rango
+            return rows
+
+    args = dict(now_ms=lambda: now, sleep=lambda s: None, log=lambda m: None)
+    for interval in ("1d", "4h"):
+        settings = {**diario.DEFAULTS, "intervalo": interval}
+        day, _, _ = diario.scan_day(settings, giro.GIRO_DEFAULT, client_factory=lambda m: Wide(m, now), **args)
+        plain, _, _ = diario.scan_day(settings, giro.GIRO_DEFAULT, client_factory=lambda m: FakeClient(m, now), **args)
+        assert [c["simbolo"] for c in day["monedas"]] == [c["simbolo"] for c in plain["monedas"]]  # las mismas monedas
+        assert all(c["prioridad"] == {"rango": 30.0, "volumen": 72000} for c in day["monedas"])
+        assert not any("prioridad" in c for c in plain["monedas"])
+        assert "sí: rango 30 %" in diario.summary_markdown(settings, day, [])
+        merged, _ = diario.merge_day(None, day["fecha"], day["monedas"])
+        assert merged["monedas"][0]["prioridad"]["rango"] == 30
 
 
 def test_diario_cli_scans_and_merges(tmp_path, monkeypatch):

@@ -114,6 +114,7 @@ input[type="search"] { width: 13rem; max-width: 100%; }
 .giro { font: 500 11px/1 var(--font-mono); font-variant-numeric: tabular-nums; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 3px 5px; white-space: nowrap; }
 .giro.g-alto { color: var(--up); border-color: currentColor; }
 .giro.g-medio { color: var(--accent); border-color: currentColor; }
+.badge.prio { color: var(--panel); background: var(--star); border-color: var(--star); }
 .giro-parts { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: 12.5px; color: var(--muted); }
 .giro-parts b { font: 500 12.5px var(--font-mono); color: var(--fg); font-variant-numeric: tabular-nums; }
 .giro-box { display: grid; gap: 12px; padding: 0 14px 14px; }
@@ -237,7 +238,7 @@ body.tracking .scan-only { display: none !important; }
   .coins tbody tr { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "coin pct" "then now" "low high" "r50 giro"; gap: 2px 12px; padding: 9px 12px; border-bottom: 1px solid var(--grid); }
   .coins tbody tr:last-child { border-bottom: 0; }
   .coins td { padding: 0; border: 0; }
-  .coins .c-coin { grid-area: coin; }
+  .coins .c-coin { grid-area: coin; white-space: normal; }
   .coins .c-pct { grid-area: pct; font-weight: 500; }
   .coins .c-then { grid-area: then; text-align: left; font-size: 12.5px; }
   .coins .c-now { grid-area: now; font-size: 12.5px; }
@@ -360,6 +361,9 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
     <span class="filter">
       <input type="checkbox" id="f-closed"><label for="f-closed">Solo velas cerradas</label>
     </span>
+    <span class="filter" title="Vela del día con 20 % o más de rango (mínimo → máximo) y 13 M USDT o menos de volumen">
+      <input type="checkbox" id="f-prio"><label for="f-prio">Solo prioridad</label>
+    </span>
     <span class="filter">
       <input type="checkbox" id="f-cross"><label for="f-cross">Cruce reciente:</label>
       máx. <input type="number" id="f-cross-n" min="1" step="1" value="5" inputmode="numeric" aria-label="Velas como máximo desde el cruce de MA rápida sobre MA media"> velas
@@ -429,6 +433,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
     <div class="viewer-title">
       <span class="sym" id="v-sym"></span>
       <span class="badge" id="v-badge"></span>
+      <span id="v-prio" hidden></span>
       <button class="star" id="v-star" type="button" hidden></button>
       <span class="price" id="v-price"></span>
       <span class="chg" id="v-chg"></span>
@@ -471,7 +476,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
   const SIZES = { s: 90, m: 120, l: 160 };  // velas visibles en cada mini-gráfico
   const VOL_MAS = [5, 25];  // medias de las barras de volumen del gráfico ampliado
   const state = { data: null, items: [], view: [], market: "todos", sort: "distancia", q: "", size: "m", current: -1, tf: null, vtf: null, freshSince: 0, trackSaved: null,
-    filters: { cerradas: false, cruce: false, cruceN: 5, acum: false, acumPct: 4, acumDias: 5 } };
+    filters: { cerradas: false, prioridad: false, cruce: false, cruceN: 5, acum: false, acumPct: 4, acumDias: 5 } };
   const minis = new Map();  // elemento .mini -> entrada de gráfico
   let big = null;
   let lastFocus = null;
@@ -710,10 +715,11 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
     }
     return n ? { days: n, min, max, from: days[days.length - n][0], to: days[days.length - 1][0] } : { days: 0 };
   }
-  const filtersOn = () => state.filters.cerradas || state.filters.cruce || state.filters.acum;
+  const filtersOn = () => state.filters.cerradas || state.filters.prioridad || state.filters.cruce || state.filters.acum;
   function passes(it) {
     const f = state.filters;
     it._acc = null;
+    if (f.prioridad && !it.prioridad) return false;
     if (f.cerradas || f.cruce) {
       const rows = rowsFor(it, state.data.intervalo);
       const st = rows ? maState((f.cerradas ? closedRows(rows, state.data.intervalo) : rows).map((k) => k[4])) : null;
@@ -740,6 +746,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
     const num = (id, min, int) => { const v = parseFloat($(id).value); return isFinite(v) && v >= min ? (int ? Math.floor(v) : v) : null; };
     const f = state.filters;
     f.cerradas = $("f-closed").checked;
+    f.prioridad = $("f-prio").checked;
     f.cruceN = num("f-cross-n", 1, true) || f.cruceN;
     f.cruce = $("f-cross").checked;
     f.acumPct = num("f-acc-pct", 0.01, false) || f.acumPct;
@@ -750,6 +757,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
   function showFilters() {
     const f = state.filters;
     $("f-closed").checked = f.cerradas;
+    $("f-prio").checked = f.prioridad;
     $("f-cross").checked = f.cruce;
     $("f-cross-n").value = f.cruceN;
     $("f-acc").checked = f.acum;
@@ -771,7 +779,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
     if (state.data) renderGrid();
   }
   let filterTimer = 0;
-  for (const id of ["f-closed", "f-cross", "f-acc"]) $(id).addEventListener("change", onFilterChange);
+  for (const id of ["f-closed", "f-prio", "f-cross", "f-acc"]) $(id).addEventListener("change", onFilterChange);
   for (const id of ["f-cross-n", "f-acc-pct", "f-acc-days"]) {
     $(id).addEventListener("input", (e) => { clearTimeout(filterTimer); filterTimer = setTimeout(() => onFilterChange(e), 350); });
     $(id).addEventListener("change", (e) => { clearTimeout(filterTimer); onFilterChange(e); showFilters(); });  // vacío o no válido: vuelve el valor en uso
@@ -928,6 +936,29 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
     return (giroWeightCache = w);
   }
 
+  // ---------- prioridad ----------
+  // Marca las monedas cuya vela diaria (la del día, en curso) tiene 20 % o más de rango y 13 M USDT o menos de volumen.
+  // En la simulación de 2023 a 2026 llegaron a +50 % en 10 días unas 3 veces más que el resto de la lista. No quita
+  // ninguna moneda. La misma regla está en momento_b/diario.py (mark_priority).
+  const PRIO_RANGE = 20, PRIO_VOLUME = 13e6;
+  function priorityOf(rows, now = Date.now()) {
+    const k = rows && rows[rows.length - 1];
+    if (!k || k[0] + DAY_MS <= now || !(k[3] > 0) || !(k[6] > 0)) return null;  // sin vela de hoy o sin volumen
+    const rango = (k[2] / k[3] - 1) * 100;
+    return rango >= PRIO_RANGE - 1e-9 && k[6] <= PRIO_VOLUME ? { rango: Math.round(rango * 10) / 10, volumen: Math.round(k[6]) } : null;
+  }
+  // Si la moneda está en spot y en futuros decide su vela de futuros, y la marca vale para las dos.
+  function markPriority(mercados, interval) {
+    const coins = Object.values(mercados).flatMap((m) => m.coincidencias || []), byCoin = new Map();
+    for (const c of coins) if (c.mercado === "futures" || !byCoin.has(coinOf(c))) byCoin.set(coinOf(c), c);
+    for (const [coin, c] of byCoin) byCoin.set(coin, priorityOf(interval === "1d" ? c.velas : (c.graficos || {})["1d"]));
+    for (const c of coins) { const p = byCoin.get(coinOf(c)); if (p) c.prioridad = p; else delete c.prioridad; }
+  }
+  function priorityBadge(p) {
+    return p ? h("span", { class: "badge prio", text: "Prioridad", title: "Vela del día al escanear: rango " + p.rango.toLocaleString("es-ES") + " % y volumen " +
+      fmtVol(p.volumen) + " USDT (20 % o más y 13 M o menos). Llegan a +50 % más a menudo que el resto, pero la mayoría no llega." }) : null;
+  }
+
   // ---------- cuadrícula ----------
   const SORTS = {
     distancia: (a, b) => a.dist_ma_lenta_pct - b.dist_ma_lenta_pct,
@@ -980,7 +1011,8 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
         expand),
       h("div", { class: "figures" },
         h("span", { class: "price", text: fmtPrice(it.precio) }),
-        h("span", { class: "chg " + (chg >= 0 ? "up" : "down"), text: fmtPct(chg) + " 24h" })),
+        h("span", { class: "chg " + (chg >= 0 ? "up" : "down"), text: fmtPct(chg) + " 24h" }),
+        priorityBadge(it.prioridad)),
       maLegend(it, null, state.tf),
       mini,
       tfChips(it),
@@ -1240,6 +1272,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
         h("span", null, h("b", { text: (index + 1) + "/" + state.view.length }))].filter(Boolean));
     }
     showGiroParts(it.giro && it.giro.partes);
+    $("v-prio").replaceWith(Object.assign(priorityBadge(it.prioridad) || h("span", { hidden: true }), { id: "v-prio" }));
     const link = $("v-link");
     link.hidden = !!state.data.ejemplo;
     link.href = binanceUrl(it);
@@ -1923,6 +1956,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
     if (aborted) { status.textContent = "Escaneo detenido."; return; }
     const done = "Escaneo terminado " + new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) + ".";
     status.textContent = done;
+    markPriority(mercados, opts.interval);
     const fecha = opts.track ? recordScan(mercados, opts.interval) : null;
     if (opts.track && recordScanSettings(opts) && !fecha && ghConfig()) syncPending();
     if (fecha) {
@@ -2018,7 +2052,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
   // giro (indicador al escanear) y libro (libro de órdenes) solo los tienen los escaneos desde que existen.
   function cleanDay(day) {
     return { fecha: day.fecha, monedas: day.monedas.map((c) => ({ mercado: c.mercado, simbolo: c.simbolo, base: c.base,
-      quote: c.quote, precio: c.precio, hora: c.hora, intervalo: c.intervalo, giro: c.giro, libro: c.libro })) };
+      quote: c.quote, precio: c.precio, hora: c.hora, intervalo: c.intervalo, giro: c.giro, libro: c.libro, prioridad: c.prioridad })) };
   }
   // ---------- estrellas ----------
   // Una estrella fija una moneda en un día del seguimiento («2026-10-15|spot:GNSUSDT»): ese día aparece
@@ -2230,6 +2264,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
         const coin = { mercado: c.mercado, simbolo: c.simbolo, base: c.base, quote: c.quote, precio: c.precio, hora, intervalo: interval };
         if (c.giro) coin.giro = c.giro;
         if (c.libro) coin.libro = c.libro;
+        if (c.prioridad) coin.prioridad = c.prioridad;
         monedas.push(coin);
       }
     }
@@ -2953,7 +2988,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
     coins.forEach((c, i) => {
       const tr = h("tr", { tabindex: "0", title: "Ver el gráfico de " + c.simbolo },
         h("td", { class: "c-coin" }, starButton(c, c.fecha), h("span", { class: "coin" }, c.base || c.simbolo, h("small", { text: c.quote ? "/" + c.quote : "" })),
-          h("span", { class: "badge", text: MARKET_NAMES[c.mercado] || c.mercado })),
+          h("span", { class: "badge", text: MARKET_NAMES[c.mercado] || c.mercado }), c.prioridad ? " " : null, priorityBadge(c.prioridad)),
         withDay ? h("td", { class: "c-day", "data-label": "Seguimiento" }, shortDate(c.fecha), c.otros && c.otros.length
           ? h("small", { class: "more-days", text: " +" + c.otros.length,
               title: "También llegó a +50 % desde el seguimiento del " + c.otros.sort().map(shortDate).join(", ") })
@@ -3139,7 +3174,7 @@ body.dragging .wrap { outline: 2px dashed var(--accent); outline-offset: -8px; }
     state.view = coins.map((c) => ({
       mercado: c.mercado, simbolo: c.simbolo, base: c.base, quote: c.quote, precio: c.ahora == null ? c.precio : c.ahora,
       var_24h_pct: null, dist_ma_lenta_pct: null, velas_desde_cruce: null, cruce_visible: true,
-      _seguimiento: { fecha: c.fecha, precio: c.precio, hora: c.hora }, giro: { partes: giroPartsOf(c.fecha, c) },
+      _seguimiento: { fecha: c.fecha, precio: c.precio, hora: c.hora }, giro: { partes: giroPartsOf(c.fecha, c) }, prioridad: c.prioridad,
     }));
     openViewer(index);
   }
